@@ -453,7 +453,7 @@ export const BlogSection: React.FC<BlogSectionProps> = ({ onSelectPlan, navigate
           </div>
         </div>
 
-        <div className="mt-8 flex justify-center">
+        <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <button
             onClick={() => setIsExpanded(!isExpanded)}
             className="px-6 py-2.5 bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold rounded-full border border-white/10 flex items-center justify-center gap-2 transition-colors cursor-pointer"
@@ -466,10 +466,24 @@ export const BlogSection: React.FC<BlogSectionProps> = ({ onSelectPlan, navigate
             ) : (
               <>
                 <ChevronDown className="w-4 h-4" />
-                <span>Expand Section</span>
+                <span>Expand All {regularPosts.length} Articles</span>
               </>
             )}
           </button>
+
+          <a
+            href="/blog/"
+            onClick={(e) => {
+              if (!e.metaKey && !e.ctrlKey && !e.shiftKey && navigateTo) {
+                e.preventDefault();
+                navigateTo('/blog/');
+              }
+            }}
+            className="px-5 py-2.5 bg-indigo-600/20 hover:bg-indigo-600/35 text-sky-300 text-xs font-bold rounded-full border border-indigo-500/35 flex items-center gap-1.5 transition-colors"
+          >
+            <span>Browse Full Knowledge Base</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </a>
         </div>
 
       </div>

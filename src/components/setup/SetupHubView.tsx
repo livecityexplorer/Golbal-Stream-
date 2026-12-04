@@ -446,11 +446,15 @@ export const SetupHubView: React.FC<SetupHubViewProps> = ({
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
               {searchMatchedGuides.map((guide) => (
-                <div
+                <a
                   key={guide.id}
-                  onClick={() => {
-                    navigateTo('/setup/' + guide.slug + '/');
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  href={'/setup/' + guide.slug + '/'}
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && !e.shiftKey) {
+                      e.preventDefault();
+                      navigateTo('/setup/' + guide.slug + '/');
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
                   }}
                   className="p-4 sm:p-5 rounded-2xl bg-[#131622] border border-white/[0.08] hover:border-indigo-500/40 hover:bg-[#181d2e] transition-all cursor-pointer group flex flex-col justify-between gap-3 shadow-sm"
                 >
@@ -488,7 +492,7 @@ export const SetupHubView: React.FC<SetupHubViewProps> = ({
                       <ChevronRight className="w-3.5 h-3.5" />
                     </span>
                   </div>
-                </div>
+                </a>
               ))}
             </div>
           )}
@@ -518,10 +522,20 @@ export const SetupHubView: React.FC<SetupHubViewProps> = ({
             <div className="flex md:grid md:grid-cols-6 overflow-x-auto gap-2 sm:gap-2.5 pb-2 pt-0.5 no-scrollbar snap-x touch-pan-x">
               {DEVICE_CATEGORIES.map((cat) => {
                 const isSelected = selectedCategory === cat.id;
+                const categoryHubUrl =
+                  cat.id === 'android-tv' ? '/setup/android/'
+                  : cat.id === 'apple' ? '/setup/apple-tv/'
+                  : `/setup/${cat.id}/`;
                 return (
-                  <button
+                  <a
                     key={cat.id}
-                    onClick={() => setSelectedCategory(cat.id)}
+                    href={categoryHubUrl}
+                    onClick={(e) => {
+                      if (!e.metaKey && !e.ctrlKey && !e.shiftKey) {
+                        e.preventDefault();
+                        setSelectedCategory(cat.id);
+                      }
+                    }}
                     className={`shrink-0 min-w-[125px] sm:min-w-[140px] md:min-w-0 snap-start p-3 rounded-xl border text-left transition-all flex flex-col justify-between gap-2 cursor-pointer relative group min-h-[72px] sm:min-h-[80px] ${
                       isSelected
                         ? 'bg-[#1a2136] border-indigo-500 shadow-md ring-1 ring-indigo-500/40'
@@ -552,7 +566,7 @@ export const SetupHubView: React.FC<SetupHubViewProps> = ({
                     {isSelected && (
                       <div className="absolute -bottom-0.5 left-1/2 -translate-x-1/2 w-8 h-0.5 bg-indigo-500 rounded-full" />
                     )}
-                  </button>
+                  </a>
                 );
               })}
             </div>
@@ -588,17 +602,21 @@ export const SetupHubView: React.FC<SetupHubViewProps> = ({
                       </p>
                     </div>
 
-                    <button
-                      onClick={() => {
-                        navigateTo('/setup/cbr-tv-desktop');
-                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    <a
+                      href="/setup/cbr-tv-desktop/"
+                      onClick={(e) => {
+                        if (!e.metaKey && !e.ctrlKey && !e.shiftKey) {
+                          e.preventDefault();
+                          navigateTo('/setup/cbr-tv-desktop/');
+                          window.scrollTo({ top: 0, behavior: 'smooth' });
+                        }
                       }}
                       className="px-4 py-2.5 sm:px-5 sm:py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all shadow-md shadow-indigo-950/60 shrink-0 cursor-pointer active:scale-95 min-h-[44px]"
                     >
                       <Play className="w-3.5 h-3.5 fill-white" />
                       <span>Open Full Desktop Guide</span>
                       <ChevronRight className="w-4 h-4" />
-                    </button>
+                    </a>
                   </div>
 
                   <div className="pt-4 sm:pt-5">

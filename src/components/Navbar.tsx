@@ -126,56 +126,111 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* DESKTOP NAVIGATION MENU ITEMS                            */}
           {/* ======================================================== */}
           <nav className="hidden lg:flex items-center gap-5 xl:gap-7 text-[13px] xl:text-sm font-semibold text-slate-300">
-            <a href="#sports" className="hover:text-white transition-colors duration-200 flex items-center gap-1.5 whitespace-nowrap text-sky-200 hover:text-white">
+            <a
+              href="/sports/"
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey) {
+                  e.preventDefault();
+                  const isHome = currentPath === '/' || currentPath === '';
+                  if (isHome) {
+                    document.getElementById('sports')?.scrollIntoView({ behavior: 'smooth' });
+                  } else if (navigateTo) {
+                    navigateTo('/sports/');
+                  }
+                }
+              }}
+              className="hover:text-white transition-colors duration-200 flex items-center gap-1.5 whitespace-nowrap text-sky-200 hover:text-white"
+            >
               <span>Live Sports</span>
               <span className="px-1.5 py-0.5 rounded text-rose-300 text-[10px] font-black font-mono bg-rose-500/20 border border-rose-400/30 animate-pulse">
                 4K Live
               </span>
             </a>
-            <a href="#channels" className="hover:text-white transition-colors duration-200 flex items-center gap-1.5 whitespace-nowrap">
+            <a
+              href="/channels/"
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey) {
+                  e.preventDefault();
+                  const isHome = currentPath === '/' || currentPath === '';
+                  if (isHome) {
+                    document.getElementById('channels')?.scrollIntoView({ behavior: 'smooth' });
+                  } else if (navigateTo) {
+                    navigateTo('/channels/');
+                  }
+                }
+              }}
+              className="hover:text-white transition-colors duration-200 flex items-center gap-1.5 whitespace-nowrap"
+            >
               <span>{t.nav.channels}</span>
               <span className="px-1.5 py-0.5 rounded text-sky-300 text-[10px] font-black font-mono bg-sky-500/10 border border-sky-400/20">
                 {t.nav.channelsCount}
               </span>
             </a>
-            <a href="#vod" className="hover:text-white transition-colors duration-200 whitespace-nowrap">
-              {t.nav.vod}
-            </a>
-            <a href="#pricing" className="hover:text-white transition-colors duration-200 whitespace-nowrap">
-              {t.nav.pricing}
-            </a>
-            <button 
-              onClick={() => {
-                if (navigateTo) {
-                  navigateTo('/');
-                  setTimeout(() => {
-                    const blogEl = document.getElementById('blog');
-                    blogEl?.scrollIntoView({ behavior: 'smooth' });
-                  }, 100);
-                } else {
-                  const blogEl = document.getElementById('blog');
-                  blogEl?.scrollIntoView({ behavior: 'smooth' });
+            <a
+              href="/#vod"
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey) {
+                  e.preventDefault();
+                  const isHome = currentPath === '/' || currentPath === '';
+                  if (isHome) {
+                    document.getElementById('vod')?.scrollIntoView({ behavior: 'smooth' });
+                  } else if (navigateTo) {
+                    navigateTo('/channels/');
+                  }
                 }
               }}
-              className="hover:text-white transition-colors duration-200 flex items-center gap-1.5 whitespace-nowrap cursor-pointer bg-transparent border-none p-0 text-left font-semibold text-slate-300"
+              className="hover:text-white transition-colors duration-200 whitespace-nowrap"
+            >
+              {t.nav.vod}
+            </a>
+            <a
+              href="/pricing/"
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey) {
+                  e.preventDefault();
+                  const isHome = currentPath === '/' || currentPath === '';
+                  if (isHome) {
+                    document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' });
+                  } else if (navigateTo) {
+                    navigateTo('/pricing/');
+                  }
+                }
+              }}
+              className="hover:text-white transition-colors duration-200 whitespace-nowrap"
+            >
+              {t.nav.pricing}
+            </a>
+            <a
+              href="/blog/"
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && navigateTo) {
+                  e.preventDefault();
+                  navigateTo('/blog/');
+                }
+              }}
+              className="hover:text-white transition-colors duration-200 flex items-center gap-1.5 whitespace-nowrap font-semibold text-slate-300"
             >
               <span>Blog & News</span>
               <span className="px-1.5 py-0.5 rounded text-cyan-300 text-[10px] font-black font-mono bg-cyan-500/10 border border-cyan-400/20">
                 Guides
               </span>
-            </button>
-            <button 
-              onClick={() => {
-                if (navigateTo) {
-                  navigateTo('/setup');
-                } else if (onOpenDeviceGuide) {
-                  onOpenDeviceGuide();
+            </a>
+            <a
+              href="/setup/"
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey) {
+                  e.preventDefault();
+                  if (navigateTo) {
+                    navigateTo('/setup/');
+                  } else if (onOpenDeviceGuide) {
+                    onOpenDeviceGuide();
+                  }
                 }
-              }} 
-              className="hover:text-white transition-colors duration-200 whitespace-nowrap cursor-pointer"
+              }}
+              className="hover:text-white transition-colors duration-200 whitespace-nowrap"
             >
               {t.nav.setupGuide}
-            </button>
+            </a>
           </nav>
 
           {/* ======================================================== */}
@@ -285,8 +340,14 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Navigation Links with 48px Touch Heights */}
           <div className="flex flex-col gap-1 text-sm font-extrabold text-slate-200 pt-1">
             <a
-              href="#sports"
-              onClick={() => setMobileMenuOpen(false)}
+              href="/sports/"
+              onClick={(e) => {
+                setMobileMenuOpen(false);
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && navigateTo) {
+                  e.preventDefault();
+                  navigateTo('/sports/');
+                }
+              }}
               className="min-h-[48px] px-3.5 rounded-xl hover:bg-white/5 active:bg-white/10 flex items-center justify-between border-b border-white/5 transition-colors"
             >
               <div className="flex items-center gap-2.5">
@@ -297,8 +358,14 @@ export const Navbar: React.FC<NavbarProps> = ({
             </a>
 
             <a
-              href="#channels"
-              onClick={() => setMobileMenuOpen(false)}
+              href="/channels/"
+              onClick={(e) => {
+                setMobileMenuOpen(false);
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && navigateTo) {
+                  e.preventDefault();
+                  navigateTo('/channels/');
+                }
+              }}
               className="min-h-[48px] px-3.5 rounded-xl hover:bg-white/5 active:bg-white/10 flex items-center justify-between border-b border-white/5 transition-colors"
             >
               <span className="text-slate-100">{t.nav.channels}</span>
@@ -306,7 +373,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             </a>
 
             <a
-              href="#vod"
+              href="/#vod"
               onClick={() => setMobileMenuOpen(false)}
               className="min-h-[48px] px-3.5 rounded-xl hover:bg-white/5 active:bg-white/10 flex items-center justify-between border-b border-white/5 transition-colors"
             >
@@ -315,8 +382,14 @@ export const Navbar: React.FC<NavbarProps> = ({
             </a>
 
             <a
-              href="#pricing"
-              onClick={() => setMobileMenuOpen(false)}
+              href="/pricing/"
+              onClick={(e) => {
+                setMobileMenuOpen(false);
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && navigateTo) {
+                  e.preventDefault();
+                  navigateTo('/pricing/');
+                }
+              }}
               className="min-h-[48px] px-3.5 rounded-xl hover:bg-white/5 active:bg-white/10 flex items-center justify-between border-b border-white/5 transition-colors"
             >
               <span className="text-slate-100">{t.nav.pricing}</span>
@@ -324,28 +397,38 @@ export const Navbar: React.FC<NavbarProps> = ({
             </a>
 
             <a
-              href="#blog"
-              onClick={() => setMobileMenuOpen(false)}
+              href="/blog/"
+              onClick={(e) => {
+                setMobileMenuOpen(false);
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && navigateTo) {
+                  e.preventDefault();
+                  navigateTo('/blog/');
+                }
+              }}
               className="min-h-[48px] px-3.5 rounded-xl hover:bg-white/5 active:bg-white/10 flex items-center justify-between border-b border-white/5 transition-colors"
             >
               <span className="text-slate-100">Blog, News & 4K Guides</span>
               <span className="text-[10px] px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-400 font-mono font-black">NEW</span>
             </a>
 
-            <button
-              onClick={() => {
+            <a
+              href="/setup/"
+              onClick={(e) => {
                 setMobileMenuOpen(false);
-                if (navigateTo) {
-                  navigateTo('/setup');
-                } else if (onOpenDeviceGuide) {
-                  onOpenDeviceGuide();
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey) {
+                  e.preventDefault();
+                  if (navigateTo) {
+                    navigateTo('/setup/');
+                  } else if (onOpenDeviceGuide) {
+                    onOpenDeviceGuide();
+                  }
                 }
               }}
-              className="min-h-[48px] px-3.5 rounded-xl hover:bg-white/5 active:bg-white/10 flex items-center gap-2.5 text-left text-slate-200 cursor-pointer transition-colors"
+              className="min-h-[48px] px-3.5 rounded-xl hover:bg-white/5 active:bg-white/10 flex items-center gap-2.5 text-left text-slate-200 transition-colors"
             >
               <HelpCircle className="w-4 h-4 text-sky-400 shrink-0" />
               <span>{t.nav.setupGuide}</span>
-            </button>
+            </a>
           </div>
 
           {/* Bottom Mobile CTAs with Enhanced Touch Ergonomics */}

@@ -163,27 +163,47 @@ export const Footer: React.FC<FooterProps> = ({
               </a>
             </div>
 
-            {/* Flagship Reviews & Promotion Hub (Direct Links for Google & Bing Crawlers) */}
+            {/* Flagship Reviews, Audits & Blog Directory */}
             <div className="pt-3 mt-3 border-t border-white/5 space-y-1.5 text-xs">
-              <div className="text-[11px] font-bold text-slate-300 uppercase tracking-wider">Flagship Guides (2026/27)</div>
+              <div className="text-[11px] font-bold text-slate-300 uppercase tracking-wider">Flagship Guides &amp; Lab Audits</div>
               <div>
                 <a href="/ukbestiptv/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/ukbestiptv/'); } }} className="text-cyan-400 hover:underline font-medium flex items-center gap-1">
-                  <span>🇬🇧</span> Why We Are Best UK IPTV (CBR TV)
+                  <span>🇬🇧</span> Best UK IPTV (CBR TV Guide)
+                </a>
+              </div>
+              <div>
+                <a href="/blog/ukbestiptv/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/blog/ukbestiptv/'); } }} className="text-slate-300 hover:text-cyan-400 hover:underline font-medium flex items-center gap-1">
+                  <span>📊</span> UK ISP Speed &amp; Latency Benchmark
                 </a>
               </div>
               <div>
                 <a href="/usabestiptv/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/usabestiptv/'); } }} className="text-cyan-400 hover:underline font-medium flex items-center gap-1">
-                  <span>🇺🇸</span> Why We Are Best USA IPTV (RedZone 4K)
+                  <span>🇺🇸</span> Best USA IPTV (RedZone 4K)
+                </a>
+              </div>
+              <div>
+                <a href="/blog/usabestiptv/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/blog/usabestiptv/'); } }} className="text-slate-300 hover:text-cyan-400 hover:underline font-medium flex items-center gap-1">
+                  <span>📊</span> USA IPTV Review &amp; Cost Audit
                 </a>
               </div>
               <div>
                 <a href="/europemoststableiptv/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/europemoststableiptv/'); } }} className="text-cyan-400 hover:underline font-medium flex items-center gap-1">
-                  <span>🇪🇺</span> Europe Most Stable IPTV (Edge CDN)
+                  <span>🇪🇺</span> Europe Most Stable IPTV
+                </a>
+              </div>
+              <div>
+                <a href="/blog/europemoststableiptv/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/blog/europemoststableiptv/'); } }} className="text-slate-300 hover:text-cyan-400 hover:underline font-medium flex items-center gap-1">
+                  <span>📊</span> Europe Edge CDN Uptime Report
                 </a>
               </div>
               <div>
                 <a href="/arabicbestiptv/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/arabicbestiptv/'); } }} className="text-cyan-400 hover:underline font-medium flex items-center gap-1">
-                  <span>🌍</span> Best Arabic IPTV (beIN 4K & Shahid)
+                  <span>🌍</span> Best Arabic IPTV (beIN 4K)
+                </a>
+              </div>
+              <div>
+                <a href="/blog/arabicbestiptv/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/blog/arabicbestiptv/'); } }} className="text-slate-300 hover:text-cyan-400 hover:underline font-medium flex items-center gap-1">
+                  <span>📊</span> MENA &amp; Diaspora Bitrate Audit
                 </a>
               </div>
             </div>
@@ -192,15 +212,35 @@ export const Footer: React.FC<FooterProps> = ({
           {/* Setup & Tools */}
           <div>
             <h4 className="text-white font-bold text-sm mb-4">{t.footer.deviceSetup}</h4>
-            <ul className="space-y-2.5">
+            <ul className="space-y-2">
               <li><a href="/setup/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/'); } }} className="text-cyan-400 hover:underline text-left flex items-center gap-1 font-bold cursor-pointer"><span>🛠️</span> All Device Setup Guides</a></li>
+              <li><a href="/setup/firestick/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/firestick/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">Amazon FireStick 4K Hub</a></li>
+              <li><a href="/setup/tivimate/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/tivimate/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">TiviMate IPTV Setup Hub</a></li>
+              <li><a href="/setup/smarters/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/smarters/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">IPTV Smarters Pro Hub</a></li>
+              <li><a href="/setup/smart-tv/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/smart-tv/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">Samsung &amp; LG Smart TV Hub</a></li>
+              <li><a href="/setup/apple-tv/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/apple-tv/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">Apple TV 4K &amp; iOS Hub</a></li>
+              <li><a href="/setup/android/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/android/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">Android TV &amp; Nvidia Shield</a></li>
+              <li><a href="/setup/pc-web/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/pc-web/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">PC, Mac &amp; Web Player</a></li>
+              <li><a href="/setup/formuler-mag/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/formuler-mag/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">Formuler MOL3 &amp; MAG</a></li>
               <li><a href="/setup/cbr-tv/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/cbr-tv/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">CBR TV App (Code: 2130837)</a></li>
-              <li><a href="/setup/firestick-smarters-pro/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/firestick-smarters-pro/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">IPTV Smarters Pro FireStick</a></li>
-              <li><a href="/setup/firestick-tivimate/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/firestick-tivimate/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">TiviMate 4K Sideload Guide</a></li>
-              <li><a href="/setup/smart-tv-ibo-player/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/smart-tv-ibo-player/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">Samsung & LG Smart TV (IBO)</a></li>
-              <li><a href="/setup/apple-tv-iptvx/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/apple-tv-iptvx/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">Apple TV 4K & iPhone (IPTVX)</a></li>
-              <li><a href="/setup/formuler-mytvonline3/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/formuler-mytvonline3/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">Formuler Z11 & MAG Stalker</a></li>
-              <li><button onClick={onOpenSpeedTest} className="text-sky-400 hover:underline text-left flex items-center gap-1 font-bold cursor-pointer"><Zap className="w-3 h-3" /> {t.footer.speedTest}</button></li>
+              <li><a href="/setup/cbr-tv-desktop/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/setup/cbr-tv-desktop/'); } }} className="hover:text-sky-300 transition-colors text-left cursor-pointer">CBR TV Desktop (Win/Mac)</a></li>
+              <li>
+                <a
+                  href="/speed-test/"
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && navigateTo) {
+                      e.preventDefault();
+                      navigateTo('/speed-test/');
+                    } else if (onOpenSpeedTest) {
+                      e.preventDefault();
+                      onOpenSpeedTest();
+                    }
+                  }}
+                  className="text-sky-400 hover:underline text-left flex items-center gap-1 font-bold cursor-pointer"
+                >
+                  <Zap className="w-3 h-3" /> {t.footer.speedTest}
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -259,19 +299,28 @@ export const Footer: React.FC<FooterProps> = ({
                   <span>{supportEmail}</span>
                 </a>
               </li>
-              <li><a href="#faq" className="hover:text-sky-300 transition-colors">{t.footer.vpnFaqs}</a></li>
+              <li><a href="/channels/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/channels/'); } }} className="hover:text-sky-300 transition-colors">18,500+ Channels Directory</a></li>
+              <li><a href="/sports/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/sports/'); } }} className="hover:text-sky-300 transition-colors">Live 4K Sports Fixtures</a></li>
+              <li><a href="/pricing/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/pricing/'); } }} className="hover:text-sky-300 transition-colors">Subscription Pricing Plans</a></li>
+              <li><a href="/faq/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/faq/'); } }} className="hover:text-sky-300 transition-colors">{t.footer.vpnFaqs}</a></li>
+              <li><a href="/blog/" onClick={(e) => { if (!e.metaKey && !e.ctrlKey && navigateTo) { e.preventDefault(); navigateTo('/blog/'); } }} className="hover:text-sky-300 transition-colors">Blog &amp; Knowledge Base</a></li>
               <li>
-                {onOpenFreeTrial ? (
-                  <button
-                    onClick={onOpenFreeTrial}
-                    className="hover:text-sky-300 transition-colors text-left cursor-pointer flex items-center gap-1"
-                  >
-                    <span>{t.footer.trialPass}</span>
-                    <span className="text-[10px] bg-emerald-500/20 text-emerald-400 font-bold px-1.5 py-0.2 rounded border border-emerald-500/30">Free</span>
-                  </button>
-                ) : (
-                  <a href="#pricing" className="hover:text-sky-300 transition-colors">{t.footer.trialPass}</a>
-                )}
+                <a
+                  href="/free-trial/"
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && onOpenFreeTrial) {
+                      e.preventDefault();
+                      onOpenFreeTrial();
+                    } else if (!e.metaKey && !e.ctrlKey && navigateTo) {
+                      e.preventDefault();
+                      navigateTo('/free-trial/');
+                    }
+                  }}
+                  className="hover:text-sky-300 transition-colors text-left cursor-pointer flex items-center gap-1"
+                >
+                  <span>{t.footer.trialPass}</span>
+                  <span className="text-[10px] bg-emerald-500/20 text-emerald-400 font-bold px-1.5 py-0.2 rounded border border-emerald-500/30">Free</span>
+                </a>
               </li>
               {onOpenTrafficBooster && (
                 <li>

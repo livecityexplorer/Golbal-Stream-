@@ -47,19 +47,50 @@ export const LiveFixturesSchedule: React.FC<LiveFixturesScheduleProps> = ({ fixt
     }
 
     const sportsEvents = allFixtures.slice(0, 10).map((f) => {
-      const cleanTime = f.timeUK ? f.timeUK.replace(' BST', '').replace(' GMT', '').replace(' EST', '').replace(' PM', '').trim() : '15:00';
+      const timeMatch = (f.timeUK || '15:00').match(/(\d{1,2}):(\d{2})/);
+      const hour = timeMatch ? parseInt(timeMatch[1], 10) % 24 : 15;
+      const minute = timeMatch ? parseInt(timeMatch[2], 10) % 60 : 0;
+
+      const eventStart = new Date();
+      if (f.dayLabel && f.dayLabel.toLowerCase().includes('tomorrow')) {
+        eventStart.setUTCDate(eventStart.getUTCDate() + 1);
+      }
+      eventStart.setUTCHours(hour, minute, 0, 0);
+      const eventEnd = new Date(eventStart.getTime() + 2 * 60 * 60 * 1000);
+
       const broadcasterList = Array.isArray(f.channels) && f.channels.length > 0 
         ? f.channels.join(', ') 
         : 'Sky Sports 4K / TNT Sports Ultimate / NBC Peacock';
 
+      const venueName = f.stadium || f.venue || `${f.homeTeam} Stadium`;
+      const isNorthAmerica = f.leagueKey === 'nfl' || f.leagueKey === 'nba';
+      const venueLocality = venueName.includes(',') ? venueName.split(',').pop()!.trim() : (isNorthAmerica ? 'New York' : 'London');
+      const venueCountry = isNorthAmerica ? 'US' : (f.leagueKey === 'serie-a' ? 'IT' : (f.leagueKey === 'bundesliga' ? 'DE' : (f.leagueKey === 'ligue-1' ? 'FR' : 'GB')));
+
       return {
         "@type": "SportsEvent",
         "name": `${f.homeTeam} vs ${f.awayTeam}`,
+        "description": `Watch ${f.homeTeam} vs ${f.awayTeam} (${f.league || 'Live Sports'}) in native 4K 60FPS UHD with live commentary on ${broadcasterList}.`,
+        "image": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1200&h=630&q=85",
         "sport": f.league || "Football",
-        "startDate": `2026-11-09T${cleanTime}:00+00:00`,
+        "startDate": eventStart.toISOString(),
+        "endDate": eventEnd.toISOString(),
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
         "location": {
           "@type": "Place",
-          "name": f.stadium || f.venue || `${f.homeTeam} Stadium`
+          "name": venueName,
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": venueName,
+            "addressLocality": venueLocality,
+            "addressCountry": venueCountry
+          }
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "GlobalStreamHub 4K VIP",
+          "url": "https://globalstreamhub.net/"
         },
         "competitor": [
           {
@@ -71,6 +102,14 @@ export const LiveFixturesSchedule: React.FC<LiveFixturesScheduleProps> = ({ fixt
             "name": f.awayTeam
           }
         ],
+        "offers": {
+          "@type": "Offer",
+          "url": "https://globalstreamhub.net/free-trial/",
+          "price": "0.00",
+          "priceCurrency": "GBP",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-11-01T00:00:00Z"
+        },
         "broadcastOfEvent": {
           "@type": "BroadcastService",
           "name": broadcasterList,
