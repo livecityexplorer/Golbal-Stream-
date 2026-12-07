@@ -171,9 +171,10 @@ AddType 'text/html; charset=UTF-8' html
   # Explicitly allow static SEO & discovery assets to be served directly without rewrite
   RewriteRule ^(sitemap\.xml|robots\.txt|rss\.xml|llms\.txt|llms-full\.txt)$ - [L]
 
-  # Clean URLs: If a matching pre-rendered .html file exists, serve it directly with 200 OK (avoids trailing slash 301 redirects)
-  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
-  RewriteRule ^(.*)$ $1.html [L]
+  # Enforce trailing slash on pre-rendered directories for Apache parity with GitHub Pages
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.*[^/])$ https://globalstreamhub.net/$1/ [R=301,L]
 
   # Don't rewrite files or directories that exist physically
   RewriteCond %{REQUEST_FILENAME} -f [OR]

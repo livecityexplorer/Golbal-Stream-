@@ -378,7 +378,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     badge: 'Popular Classic',
     downloaderCode: '80198',
     appUrl: 'https://www.iptvsmarters.com/smarters.apk',
-    summary: 'The world-famous IPTV Smarters Pro delivers a modern, touch & remote-friendly interface for Live TV, Movies, Series, Catch Up, and Radio with built-in parental controls and external player support.',
+    summary: 'The world-famous IPTV Smarters Pro delivers a modern, remote-friendly interface for Live TV, Movies, Series, Catch Up, and Radio on Amazon FireStick 4K, 4K Max, and Fire TV Cube—complete with built-in ExoPlayer/VLC switching, 4-digit parental PIN locks, and multi-screen sports streaming.',
     targetKeywords: [
       'iptv smarters pro firestick',
       'downloader code iptv smarters fire tv',
@@ -394,29 +394,62 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Open Downloader on FireStick',
-        description: 'Launch Downloader. In the URL field, enter the quick code 80198.',
+        title: 'Enable Unknown Sources & Open Downloader on FireStick',
+        description: 'On your FireStick home screen go to Settings > My Fire TV > Developer Options and set Apps from Unknown Sources (Install Unknown Apps) to ON for Downloader. Launch Downloader and enter official shortcode 80198.',
         codeOrValue: '80198',
+        tip: 'If Developer Options is hidden on newer Fire OS 8 sticks, open My Fire TV > About, select your Fire TV Stick name, and click the center OK button 7 times rapidly.'
       },
       {
         stepNumber: 2,
-        title: 'Install IPTV Smarters Pro',
-        description: 'Wait for the download to complete and click Install. Then click Open.',
+        title: 'Download & Install IPTV Smarters Pro APK',
+        description: 'Wait for Downloader to fetch the official Smarters Pro APK (~35 MB), press Install when the FireOS prompt appears, click Done, and choose Delete on the APK installer file to free storage.',
       },
       {
         stepNumber: 3,
         title: 'Select "Login with Xtream Codes API"',
-        description: 'Choose "Login with Xtream Codes API" (or "Add New User").',
+        description: 'Open IPTV Smarters Pro from Your Apps & Channels, select TV layout (for television screens), accept the disclaimer, and choose "Login with Xtream Codes API" rather than M3U file upload.',
       },
       {
         stepNumber: 4,
-        title: 'Enter Login Details',
-        description: 'Enter Any Name (e.g. StreamUK), your Username, Password, and Server URL from your activation message.',
+        title: 'Enter Your GlobalStreamHub Login Credentials',
+        description: 'Enter Any Name (e.g. GlobalStreamHub 4K), your Username, Password, and Server URL exactly as shown in your WhatsApp/Email activation sheet with no trailing spaces.',
+        tip: 'Double-check http:// vs https:// and ensure the letter O is not typed instead of zero (0).'
       },
       {
         stepNumber: 5,
-        title: 'Click "Add User" & Start Streaming',
-        description: 'Click "Add User". The app will download Live Channels, VOD Movies, and Series categories in under 10 seconds.',
+        title: 'Load Live Channels, VOD & Configure Stream Format',
+        description: 'Click "Add User". Smarters Pro will sync all 18,500+ Live Channels and 65,000+ VOD Movies/Series in under 10 seconds. Open Settings > Stream Format and confirm MPEG-TS (.ts) is active for lowest live sports latency.',
+      },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'Stream Format',
+        value: 'MPEG-TS (.ts)',
+        explanation: 'Provides sub-second channel zapping and smooth 60FPS live sports playback on FireStick 4K & 4K Max.',
+      },
+      {
+        setting: 'Live TV Player Selection',
+        value: 'Hardware Decoder (Native)',
+        explanation: 'Offloads HEVC/H.265 4K decoding directly to the FireStick GPU to prevent thermal throttling during 90-minute football matches.',
+      },
+      {
+        setting: 'Auto-Update Channels & EPG',
+        value: 'Every 24 Hours on Startup',
+        explanation: 'Automatically refreshes Saturday 3pm Premier League, PPV Boxing, and new 4K cinema additions.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Why is IPTV Smarters Pro not appearing in the Amazon App Store?',
+        a: 'Amazon removed third-party Xtream/M3U apps from the default App Store search, so sideloading via Downloader shortcode 80198 (or installing our official CBR TV app via Downloader code 2130837) takes less than 60 seconds and works identically.',
+      },
+      {
+        q: 'Should I use Xtream Codes API or M3U Playlist URL in Smarters Pro?',
+        a: 'Always choose Login with Xtream Codes API. Xtream API loads 18,500+ channels 4x faster, separates Live TV from Movies/Series cleanly, and keeps your 7-day EPG TV guide synchronized.',
+      },
+      {
+        q: 'How do I fix Smarters Pro buffering or "Playback Error" on FireStick?',
+        a: 'Open Smarters Settings > Player Settings and switch the Live TV player from Native to VLC/ExoPlayer, confirm Stream Format is set to MPEG-TS, and clear the FireStick app cache inside Settings > Applications > Manage Installed Applications.',
       },
     ],
     pros: [
@@ -445,7 +478,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     verifiedDate: 'August 2026',
     downloaderCode: '82375',
     appUrl: 'https://implayer.tv/d',
-    summary: 'iMPlayer offers a stunning Android TV / Fire TV interface inspired by modern cable set-top boxes, featuring cloud playlist management, multi-screen streaming, and advanced channel grouping.',
+    summary: 'iMPlayer offers a polished cable-box interface for Amazon FireStick 4K, 4K Max, and Fire TV Cube—featuring universal web cloud playlist sync, customizable channel lists, multi-screen sports quad view, and scheduled DVR recording to internal or OTG USB storage.',
     targetKeywords: [
       'implayer firestick setup',
       'downloader code 82375 implayer',
@@ -461,18 +494,55 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
       {
         stepNumber: 1,
         title: 'Download via Official Code 82375',
-        description: 'Open Downloader on FireStick, type official code 82375 (or URL implayer.tv/d), and click Go to download and install iMPlayer.',
+        description: 'Ensure Unknown Apps is enabled for Downloader inside FireStick Settings > My Fire TV > Developer Options. Open Downloader, type official code 82375 (or implayer.tv/d), and click Go to install iMPlayer.',
         codeOrValue: '82375',
+        tip: 'For an ad-free plug-and-play alternative with zero manual server typing, our official CBR TV App uses Downloader code 2130837.'
       },
       {
         stepNumber: 2,
-        title: 'Select Xtream Codes API',
-        description: 'Open iMPlayer, select "Add Playlist", and choose "Xtream Codes".',
+        title: 'Select Playlist Management & Xtream Codes API',
+        description: 'Launch iMPlayer, press OK on "Add Playlist", and pick "Xtream Codes". Optionally link your FireStick MAC/Device ID at dashboard.implayer.tv to push edits from your phone or laptop browser.',
       },
       {
         stepNumber: 3,
-        title: 'Enter StreamUK Credentials',
-        description: 'Type Server URL, Username, and Password, then click Connect.',
+        title: 'Enter GlobalStreamHub Credentials & Save',
+        description: 'Type your Server URL (http://uk-premium.streamdns.me:8080), Username, and Password, verify VOD/Series sync is checked, and click Connect to load the live TV guide.',
+      },
+      {
+        stepNumber: 4,
+        title: 'Configure Hardware Decoder & Multi-Screen Sports',
+        description: 'Press the Menu key while watching any live match, open Playback Settings, set Video Decoder to Hardware (ExoPlayer), and enable Auto Frame Rate matching for smooth 50fps/60fps broadcasts.',
+      },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'Video Player Engine',
+        value: 'ExoPlayer (Hardware Acceleration)',
+        explanation: 'Ensures crisp 4K HEVC/H.265 decoding on FireStick 4K Max with minimal battery or CPU heat.',
+      },
+      {
+        setting: 'Cloud Dashboard Sync',
+        value: 'Enabled via dashboard.implayer.tv',
+        explanation: 'Lets you hide unwanted countries, lock adult categories, and back up favorites across multiple FireSticks remotely.',
+      },
+      {
+        setting: 'Buffer Size',
+        value: 'Medium (3 Seconds)',
+        explanation: 'Balances instant channel switching with drop-free playback on congested Wi-Fi networks.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Can I manage my iMPlayer FireStick playlist from my phone or PC?',
+        a: 'Yes! Register a free device link at dashboard.implayer.tv to reorder channel groups, customize EPG logos, and sync backups across all your FireSticks and Android TVs automatically.',
+      },
+      {
+        q: 'Does iMPlayer work on older FireStick Lite or 3rd Gen sticks?',
+        a: 'Yes, iMPlayer runs smoothly on FireStick Lite, 3rd Gen, 4K, 4K Max, and Fire TV Cube with Fire OS 6, 7, and 8.',
+      },
+      {
+        q: 'How does iMPlayer compare to CBR TV App (2130837) and TiviMate?',
+        a: 'iMPlayer excels at cross-device cloud playlist syncing and multi-view, TiviMate offers the fastest EPG grid zapping, and the official CBR TV app (code 2130837) includes pre-configured Anti-ISP routing.',
       },
     ],
     pros: [
@@ -501,7 +571,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     badge: 'Best on Shield & Google TV',
     popular: true,
     appUrl: 'https://play.google.com/store/apps/details?id=ar.tvplayer.tv',
-    summary: 'Directly available on the official Google Play Store for Nvidia Shield TV Pro, Chromecast with Google TV, Xiaomi Mi Box, and Sony Bravia TVs. Install in 1 click and connect your StreamUK VIP playlist.',
+    summary: 'Directly available on the official Google Play Store for Nvidia Shield TV Pro, Google TV Streamer, Chromecast with Google TV, Xiaomi Mi Box, and Sony Bravia TVs. Install in one click and unlock full AI 4K upscaling, multi-view quad screen, and 7-day EPG.',
     targetKeywords: [
       'tivimate android tv setup',
       'nvidia shield iptv setup',
@@ -517,41 +587,61 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Open Google Play Store on your Android TV',
-        description: 'Navigate to the Google Play Store on your Nvidia Shield, Chromecast with Google TV, or Sony TV.',
+        title: 'Open Google Play Store on your Android TV or Google TV',
+        description: 'Navigate to Apps > Google Play Store on your Nvidia Shield TV Pro, Chromecast with Google TV, Sony Bravia, TCL, or Philips Google TV.',
       },
       {
         stepNumber: 2,
         title: 'Search & Install "TiviMate IPTV Player"',
-        description: 'Search for "TiviMate" and click Install directly from the official Google Play Store.',
+        description: 'Search for "TiviMate" and click Install directly from the official Google Play Store (no sideloading needed).',
         actionUrl: 'https://play.google.com/store/apps/details?id=ar.tvplayer.tv',
+        tip: 'Looking for an app pre-tuned with our Anti-ISP routing? Install the official CBR TV App via Downloader code 2130837.'
       },
       {
         stepNumber: 3,
-        title: 'Launch App & Add Playlist',
-        description: 'Open TiviMate, select "Add Playlist", and click "Xtream Codes".',
+        title: 'Launch TiviMate & Choose Xtream Codes Login',
+        description: 'Open TiviMate, click "Add Playlist", select "Xtream Codes", and choose the input fields using your Android TV remote or Google TV mobile keyboard.',
       },
       {
         stepNumber: 4,
         title: 'Enter Server URL, Username & Password',
-        description: 'Input your Server URL, Username, and Password. Ensure "Include VOD" is checked.',
+        description: 'Input Server URL (http://uk-premium.streamdns.me:8080), Username, and Password. Ensure "Include VOD" is checked so all 65,000+ movies and series appear alongside Live TV.',
       },
       {
         stepNumber: 5,
-        title: 'Click Done to Enjoy 4K TV & EPG',
-        description: 'Enjoy instant channel zapping, 4K HDR playback, and full 7-day TV guide.',
+        title: 'Optimize Shield AI Upscaling & 50Hz/60Hz Refresh Rate',
+        description: 'Click Done to load your 7-day TV guide. Inside TiviMate Settings > Playback, enable Audio Passthrough and Auto Frame Rate (AFR) for broadcast-grade live sports motion.',
       },
     ],
     recommendedSettings: [
       {
         setting: 'Video Decoder',
         value: 'Hardware (HW+)',
-        explanation: 'Enables full utilization of Nvidia Tegra X1+ AI upscaling on Shield TV Pro.',
+        explanation: 'Enables full utilization of Nvidia Tegra X1+ AI upscaling on Shield TV Pro and MediaTek 4K hardware decoders on Sony/TCL TVs.',
       },
       {
         setting: 'Auto Frame Rate (AFR)',
         value: 'Match Content Frame Rate (50Hz / 60Hz / 24Hz)',
-        explanation: 'Eliminates judder and matches exact UK 50Hz and US 60Hz broadcast standards.',
+        explanation: 'Eliminates judder and matches exact UK 50Hz Sky/TNT and US 60Hz ESPN/NFL broadcast standards.',
+      },
+      {
+        setting: 'Buffer Size',
+        value: 'Normal (or Small on Gigabit Ethernet)',
+        explanation: 'Delivers near-instant channel switching under 0.4s across 18,500+ channels.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does TiviMate work natively on Sony Bravia, Philips, and TCL Google TVs?',
+        a: 'Yes! Any television running certified Android TV or Google TV OS downloads TiviMate straight from the Google Play Store and runs 4K channels using your existing TV remote.',
+      },
+      {
+        q: 'How do I unlock TiviMate Premium on an Nvidia Shield or Chromecast?',
+        a: 'Install the "TiviMate Companion" app on an Android phone or subscribe on tivimate.com, then sign in inside TiviMate Settings > Unlock Premium on your Android TV to enable multi-view, catch-up, and VOD search.',
+      },
+      {
+        q: 'Why does Nvidia Shield Pro give the clearest picture on 1080p/4K streams?',
+        a: 'Nvidia Shield Pro pairs TiviMate Hardware Decoding with real-time AI-Enhanced Upscaling, sharpening 1080p 50fps UK football broadcasts to crisp 4K UHD on large OLED panels.',
       },
     ],
     pros: [
@@ -580,7 +670,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     badge: 'Apple Design Award Winner',
     popular: true,
     appUrl: 'https://apps.apple.com/app/iptvx/id1451470092',
-    summary: 'IPTVX brings the gorgeous, buttery-smooth Apple TV user experience to IPTV. Features native iCloud playlist synchronization across Apple TV 4K, iPhone, iPad, and Mac with full Dolby Vision, HDR10+, and Apple TV Remote gesture navigation.',
+    summary: 'IPTVX brings the gorgeous, buttery-smooth Apple TV user experience to IPTV. Features native iCloud playlist synchronization across Apple TV 4K, iPhone, iPad, and Mac with full Dolby Vision, HDR10+, Spatial Audio, and Apple TV Siri Remote gesture navigation.',
     targetKeywords: [
       'apple tv 4k iptv setup',
       'iptvx setup apple tv',
@@ -597,40 +687,60 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
       {
         stepNumber: 1,
         title: 'Open the Apple TV App Store',
-        description: 'Turn on your Apple TV 4K and open the App Store icon.',
+        description: 'Turn on your Apple TV 4K (1st, 2nd, or 3rd Gen) and open the official tvOS App Store icon from the home grid.',
       },
       {
         stepNumber: 2,
         title: 'Search & Download "IPTVX"',
-        description: 'Search for "IPTVX" in the App Store and click "Get" to download the app.',
+        description: 'Search for "IPTVX" in the App Store and click "Get" to download the app directly onto your Apple TV.',
         actionUrl: 'https://apps.apple.com/app/iptvx/id1451470092',
       },
       {
         stepNumber: 3,
-        title: 'Add Xtream API Service',
-        description: 'Launch IPTVX, click "Add Playlist" (+) and select "Xtream Codes API".',
+        title: 'Add Xtream API Service (Or Paste from iPhone Keyboard)',
+        description: 'Launch IPTVX, click "Add Playlist" (+), and select "Xtream Codes API". Accept the iPhone/iPad remote keyboard notification so you can copy-paste credentials in two seconds.',
+        tip: 'Using your iPhone Apple TV Remote widget lets you paste long Server URLs and passwords effortlessly without clicking letter-by-letter.'
       },
       {
         stepNumber: 4,
-        title: 'Enter Connection Details',
-        description: 'Input your Server URL (e.g. http://uk-premium.streamdns.me:8080), Username, and Password.',
+        title: 'Enter Connection Details & Toggle iCloud Sync',
+        description: 'Input Playlist Name, Server URL (http://uk-premium.streamdns.me:8080), Username, and Password, then turn on iCloud Sync so your iPhone and Mac receive the exact setup automatically.',
       },
       {
         stepNumber: 5,
-        title: 'Save & Enjoy Cinema-Grade TV',
-        description: 'Click Save. IPTVX will download all channel logos, high-resolution movie posters, and full EPG guides with iCloud synchronization.',
+        title: 'Enable Match Dynamic Range & Frame Rate in tvOS',
+        description: 'Click Save, then open Apple TV Settings > Video and Audio > Match Content and switch Match Frame Rate ON so UK 50Hz football and US 60Hz NFL feeds play with zero micro-stutter.',
       },
     ],
     recommendedSettings: [
       {
         setting: 'Video Engine',
         value: 'Native AVPlayer / Metal',
-        explanation: 'Provides zero-latency hardware decoding for 4K 60FPS sports and HDR10+ color depth.',
+        explanation: 'Provides zero-latency hardware decoding on Apple A12/A15 Bionic chips for 4K 60FPS sports, Dolby Vision, and HDR10+ color depth.',
       },
       {
         setting: 'iCloud Sync',
         value: 'Enabled',
-        explanation: 'Automatically synchronizes your favorites, watch history, and playlists across all your Apple devices.',
+        explanation: 'Automatically synchronizes your favorites, watch history, continue watching, and playlists across all your Apple devices.',
+      },
+      {
+        setting: 'tvOS Match Frame Rate',
+        value: 'ON (System Video Settings)',
+        explanation: 'Matches HDMI output refresh rate cleanly to 50Hz UK/EU sports and 24p cinema boxsets.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does IPTVX sync my playlist and favorites between Apple TV 4K and iPhone?',
+        a: 'Yes! Once logged into the same Apple ID with iCloud Drive enabled, playlists, favorites, and VOD "Continue Watching" timestamps sync automatically across Apple TV, iPhone, iPad, and macOS.',
+      },
+      {
+        q: 'Does Apple TV 4K require a VPN or sideloading for IPTVX?',
+        a: 'No sideloading is needed because IPTVX is an official Apple App Store download, and our built-in European/US Equinix CDN routing keeps streams smooth without slowing down your connection.',
+      },
+      {
+        q: 'What makes IPTVX better than free players on tvOS?',
+        a: 'IPTVX offers a Netflix-style VOD interface, Apple Top Shelf shortcuts, native Dolby Atmos audio passthrough, and instant Picture-in-Picture multitasking.',
       },
     ],
     pros: [
@@ -660,7 +770,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     badge: '100% Free App Store',
     popular: true,
     appUrl: 'https://apps.apple.com/app/smarters-player-lite/id1628995509',
-    summary: 'The most popular free player on the Apple iOS App Store. Optimized for iPhone 15/16 Pro, iPad Pro, and Apple Silicon Macs with Picture-in-Picture and background playback.',
+    summary: 'The most popular 100% free player on the Apple iOS & macOS App Store. Optimized for iPhone 15/16/17 Pro, iPad Pro, and Apple Silicon Macs with Picture-in-Picture (PiP) multitasking, AirPlay 2 4K casting, and native background audio playback.',
     targetKeywords: [
       'smarters player lite iphone setup',
       'how to watch iptv on ipad',
@@ -675,29 +785,61 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Open Apple App Store on iPhone / iPad',
-        description: 'Open the App Store and search for "Smarters Player Lite".',
+        title: 'Open Apple App Store on iPhone, iPad, or Mac',
+        description: 'Open the official Apple App Store on iOS, iPadOS, or macOS and search for "Smarters Player Lite" (do not install clone apps with paid paywalls).',
         actionUrl: 'https://apps.apple.com/app/smarters-player-lite/id1628995509',
+        tip: 'Smarters Player Lite runs natively on iPhone, iPad, and M1/M2/M3/M4 Apple Silicon Macs via the same App Store download.'
       },
       {
         stepNumber: 2,
-        title: 'Install & Open the App',
-        description: 'Click Get / Install, then launch Smarters Player Lite.',
+        title: 'Install & Allow Local Network Permission',
+        description: 'Tap Get / Install, launch Smarters Player Lite, and tap Allow when iOS asks for Local Network access so AirPlay 2 TV casting works immediately.',
       },
       {
         stepNumber: 3,
         title: 'Choose "Login with Xtream Codes API"',
-        description: 'Accept the Terms and tap "Login with Xtream Codes API".',
+        description: 'Accept the Terms of Use and tap "Login with Xtream Codes API" from the welcome screen so Live TV, Movies, Series, and EPG stay organized.',
       },
       {
         stepNumber: 4,
-        title: 'Fill in Your Login Details',
-        description: 'Enter Any Name (StreamUK), your Username, Password, and Server URL.',
+        title: 'Paste Your GlobalStreamHub Credentials',
+        description: 'Enter Any Name (e.g. GlobalStreamHub), your Username, Password, and Server URL from your WhatsApp/Email activation message with zero leading or trailing spaces.',
       },
       {
         stepNumber: 5,
-        title: 'Tap "Add User"',
-        description: 'Your Live TV channels, movies, and TV series will load in seconds.',
+        title: 'Tap "Add User" & Configure HLS / Picture-in-Picture',
+        description: 'Tap "Add User" to load all 18,500+ channels and 65,000+ VODs. Open Settings > Stream Format and confirm MPEG-TS or HLS is selected, then swipe up anytime to keep watching in a floating PiP window.',
+      },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'Stream Format (iOS / iPadOS)',
+        value: 'HLS (.m3u8) or MPEG-TS (.ts)',
+        explanation: 'Use MPEG-TS on home Wi-Fi for fastest zapping and switch to HLS on 4G/5G cellular networks for adaptive stability.',
+      },
+      {
+        setting: 'Hardware Decoding',
+        value: 'Apple VideoToolbox Enabled',
+        explanation: 'Uses the iPhone/iPad Neural & Media engine for 4K HDR playback with dramatically lower battery drain.',
+      },
+      {
+        setting: 'Picture-in-Picture & AirPlay 2',
+        value: 'Enabled',
+        explanation: 'Allows floating video while answering WhatsApp/iMessage or one-tap casting to any AirPlay-compatible Smart TV.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is Smarters Player Lite free to use on iPhone and iPad?',
+        a: 'Yes! Smarters Player Lite is 100% free on the official Apple App Store and supports Live TV, Movies, Series, and EPG with your GlobalStreamHub Xtream Codes login.',
+      },
+      {
+        q: 'Can I cast Smarters Player Lite from my iPhone to a Samsung or LG Smart TV?',
+        a: 'Yes! Tap the AirPlay icon inside the Smarters video player to mirror or cast 1080p/4K streams straight to any AirPlay 2 TV or Apple TV box.',
+      },
+      {
+        q: 'Why do channels pause when switching between Wi-Fi and 5G on iPhone?',
+        a: 'Switching networks changes your device IP temporarily. Tap the refresh icon on the stream or switch Stream Format to HLS (.m3u8) inside Smarters Settings if you travel on 5G.',
       },
     ],
     pros: [
@@ -1000,7 +1142,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     rating: 4.7,
     verifiedDate: 'August 2026',
     appUrl: 'https://cms.manage-setiptv.com/set.app',
-    summary: 'A fast, lightweight portal player available on Samsung Tizen and LG webOS app stores. Upload your M3U playlist link or Xtream details via the online management portal.',
+    summary: 'A fast, lightweight Smart TV portal player available natively inside the Samsung Tizen Smart Hub and LG webOS Content Store. Upload your GlobalStreamHub M3U Plus playlist or Xtream credentials from your phone browser via the SET IPTV web portal—no FireStick or HDMI box required.',
     targetKeywords: [
       'set iptv samsung setup',
       'set iptv lg webos',
@@ -1015,29 +1157,63 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Install SET IPTV from your TV App Store',
-        description: 'Search for "SET IPTV" in Samsung Apps or LG Content Store and install it.',
+        title: 'Install SET IPTV from Samsung Smart Hub or LG Content Store',
+        description: 'Press the Home button on your Samsung Tizen or LG webOS remote, open the TV App Store, search for "SET IPTV", and click Install.',
+        tip: 'Using a 5GHz Wi-Fi band or direct Ethernet cable into the back of your TV eliminates wireless packet loss during 4K live matches.'
       },
       {
         stepNumber: 2,
-        title: 'Find TV MAC Address',
-        description: 'Open SET IPTV to see your TV MAC Address displayed on screen.',
+        title: 'Launch SET IPTV & Note Your TV MAC Address',
+        description: 'Open SET IPTV on your Smart TV screen. Write down or photograph the unique TV MAC Address (format 7C:64:56:...) shown on the activation panel.',
       },
       {
         stepNumber: 3,
-        title: 'Open Web Portal & Upload Playlist',
-        description: 'Go to https://cms.manage-setiptv.com/set.app on your phone or PC. Enter your TV MAC and paste your M3U Plus URL, then click Send.',
+        title: 'Open the SET IPTV Management Portal & Upload Playlist',
+        description: 'On your phone or laptop visit https://cms.manage-setiptv.com/set.app, type your TV MAC Address, choose Xtream Portal or M3U Plus URL, paste your GlobalStreamHub details, complete the captcha, and click Send.',
         actionUrl: 'https://cms.manage-setiptv.com/set.app',
+        tip: 'Samsung & LG TVs have smaller RAM pools than FireSticks—ask support for a trimmed regional bouquet (e.g., UK + US + Sports) if your older TV takes over 15 seconds to parse 18,500+ channels.'
       },
       {
         stepNumber: 4,
-        title: 'Restart App on Smart TV',
-        description: 'Press the Red button on your remote to reload the playlist and start watching.',
+        title: 'Reload SET IPTV & Configure Playback Buffer',
+        description: 'Press the Red button (or Return/Reload) on your TV remote to download your channels and EPG. Open SET IPTV Settings and verify Video Player Type is set to Native Samsung/LG Hardware.',
+      },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'Video Player Engine',
+        value: 'Native Samsung Tizen / LG webOS Player',
+        explanation: 'Uses your television chipset directly for crisp 4K UHD HDR10 decoding and remote audio sync.',
+      },
+      {
+        setting: 'Network Connection',
+        value: 'Ethernet Cable or 5GHz Wi-Fi',
+        explanation: 'Smart TV Wi-Fi chips are weaker than FireStick 4K Max antennas—wired Ethernet guarantees zero 60FPS frame drops.',
+      },
+      {
+        setting: 'Stream Format',
+        value: 'MPEG-TS (.ts) or HLS (.m3u8)',
+        explanation: 'Use MPEG-TS by default; switch to HLS inside the SET IPTV portal if an older 2018–2020 TV model struggles with audio codecs.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does SET IPTV work on older Samsung (2017–2021) and LG Smart TVs without a FireStick?',
+        a: 'Yes! SET IPTV runs directly on Samsung Tizen 3.0+ and LG webOS 3.5+ Smart TVs using only your standard TV remote.',
+      },
+      {
+        q: 'Why does SET IPTV say "Playlist Empty" or take long to load on Smart TV?',
+        a: 'Either a space was pasted inside the M3U/Xtream URL on cms.manage-setiptv.com, or your older TV ran low on memory loading 65,000+ VODs. Unplug your TV from the wall for 60 seconds to clear TV RAM, or ask WhatsApp support to trim unused foreign bouquets.',
+      },
+      {
+        q: 'Can I switch between SET IPTV and IBO Player Pro on the same GlobalStreamHub line?',
+        a: 'Yes! You can manage your playlist URLs anytime across SET IPTV, IBO Player Pro, or an external FireStick—as long as only your active connection count is streaming simultaneously.',
       },
     ],
     pros: [
       'Simple web-based remote upload',
       'High compatibility with older Samsung & LG smart TV models',
+      'Zero external HDMI boxes, power cables, or extra remotes required',
     ],
   },
 
@@ -1059,7 +1235,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     verifiedDate: 'August 2026',
     badge: 'Ultimate Hardware Experience',
     popular: true,
-    summary: 'MyTVOnline 3 (MOL3) exclusively on Formuler Z11 Pro Max and Z-Series boxes is renowned by enthusiasts worldwide as the pinnacle IPTV hardware experience. Features ultra-responsive channel switching, PiP, universal group management, and multi-portal aggregation.',
+    summary: 'MyTVOnline 3 (MOL3) exclusively on Formuler Z11 Pro Max, Z11 Pro, and Z Mini boxes is renowned worldwide as the pinnacle dedicated IPTV hardware experience—delivering instant 0.2s channel switching, Picture-in-Picture, USB DVR time-shifting, and dual Xtream/Stalker portal aggregation.',
     targetKeywords: [
       'formuler z11 pro max setup iptv',
       'mytvonline3 mol3 setup guide',
@@ -1077,23 +1253,24 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Launch MyTVOnline 3 on your Formuler Box',
-        description: 'Turn on your Formuler Z11 Pro Max / Z10 and open the built-in MyTVOnline 3 (or MOL2) app.',
+        title: 'Launch MyTVOnline 3 (or MOL2) on Your Formuler Box',
+        description: 'Power on your Formuler Z11 Pro Max, Z11 Pro, or Z10 and open the built-in MyTVOnline 3 app from the home launcher.',
+        tip: 'Always accept official Formuler Market firmware and Audio Optimizer updates before adding your portal.'
       },
       {
         stepNumber: 2,
-        title: 'Click "Add Content Source" / "Add Portal"',
-        description: 'Navigate to Connections > Content Manager > Add Content Source > Select "Xtream Codes API" (or Stalker Portal if using MAC activation).',
+        title: 'Open Connections & Add Content Source',
+        description: 'Press the Menu button, go to Content Manager > Content Sources > Add Content Source, and choose "Xtream Codes API" (recommended for faster VOD & multi-room flexibility) or Stalker Portal.',
       },
       {
         stepNumber: 3,
-        title: 'Enter Connection Details',
-        description: 'Nickname: StreamUK 4K, Server URL: http://uk-premium.streamdns.me:8080, Username, and Password.',
+        title: 'Enter GlobalStreamHub Server URL & Credentials',
+        description: 'Set Nickname to GlobalStreamHub 4K, enter Server URL (http://uk-premium.streamdns.me:8080), Username, and Password, and ensure VOD & Series toggles are enabled.',
       },
       {
         stepNumber: 4,
-        title: 'Connect & Enjoy MOL3 Features',
-        description: 'Click Connect. Enjoy Formuler’s industry-leading GTV-BT1 Bluetooth remote shortcut keys, recording, and catch-up TV.',
+        title: 'Verify Automatic Framerate, EPG Offset & Time-Shift',
+        description: 'Click Connect. Open MOL3 Settings > Player Options to enable AFR (Automatic Frame Rate) and attach an external USB/MicroSD drive if you want live pause/rewind and scheduled match recording.',
       },
     ],
     recommendedSettings: [
@@ -1107,11 +1284,30 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
         value: 'Normal (3s)',
         explanation: 'Optimal for real-time live sports stability on gigabit fibre connections.',
       },
+      {
+        setting: 'Automatic Frame Rate (AFR)',
+        value: 'On (TV Live + VOD)',
+        explanation: 'Automatically switches HDMI output between 50Hz UK football, 60Hz US sports, and 24p 4K HDR movies.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Should I connect Formuler MyTVOnline 3 using Xtream Codes API or MAC/ID Portal?',
+        a: 'We strongly recommend Xtream Codes API on MOL3: it lets you load full EPG + 65,000+ VODs quickly, keeps backups portable across devices, and supports multi-portal simultaneous search.',
+      },
+      {
+        q: 'How do I fix missing audio codecs on certain Formuler 4K movies?',
+        a: 'Install the free "Audio Optimizer" utility from Formuler Market directly on your Z11/Z10 box—it adds AC3/DTS passthrough codecs in 10 seconds.',
+      },
+      {
+        q: 'Can I record live Premier League or PPV fights on Formuler Z11?',
+        a: 'Yes! Plug a high-speed USB 3.0 flash drive or SSD into your Formuler box, format it inside Formuler storage settings, and press the Record key anytime in MyTVOnline 3.',
+      },
     ],
     pros: [
       'Hardware-integrated Bluetooth remote with dedicated Guide and VOD buttons',
       'Simultaneous multi-screen and background recording to USB/SSD',
-      'Universal search across 24,000+ live channels and 120,000+ movies',
+      'Universal search across 18,500+ live channels and 65,000+ movies',
     ],
   },
 
@@ -1131,7 +1327,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     timeEstimate: '2 Mins',
     rating: 4.8,
     verifiedDate: 'August 2026',
-    summary: 'Step-by-step setup guide for MAG 254, 256, 322, 424, and MAG 524 Linux set-top boxes using your device MAC address (00:1A:79:...) and custom Stalker portal URL.',
+    summary: 'Step-by-step setup guide for Infomir MAG 254, 256, 322, 424, 520, and MAG 524w3 Linux set-top boxes using your hardware MAC address (00:1A:79:...) and dedicated Stalker/Ministra middleware portal URL.',
     targetKeywords: [
       'mag 254 setup iptv portal',
       'mag 524 portal url setup',
@@ -1145,34 +1341,67 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Locate your MAG MAC Address',
-        description: 'Look at the barcode label underneath your MAG box to find the MAC address starting with 00:1A:79:... (Provide this when ordering your StreamUK activation).',
+        title: 'Locate & Register Your MAG MAC Address',
+        description: 'Flip your MAG box over to read the sticker MAC address starting with 00:1A:79:... and share this MAC via WhatsApp/checkout so our system binds your VIP line to your hardware.',
+        tip: 'Verify the characters 0 (zero) vs O and B vs 8 carefully—one wrong digit prevents Stalker portal authentication.'
       },
       {
         stepNumber: 2,
-        title: 'Open Inner Portal Settings',
-        description: 'Power on your MAG box. If loading a portal, click "Settings" or unplug the Ethernet cable to enter Inner Portal > Go to Settings > System Settings.',
+        title: 'Open Inner Portal System Settings',
+        description: 'Boot your MAG box. If an existing portal loads, press SET / Setup on the Infomir remote (or boot briefly without Ethernet plugged in) to open Inner Portal > Settings > System Settings.',
       },
       {
         stepNumber: 3,
-        title: 'Enter Servers > Portals',
-        description: 'Navigate to "Servers" > "Portals". Set Portal 1 Name: "StreamUK 4K".',
+        title: 'Navigate to Servers > Portals',
+        description: 'Inside System Settings select "Servers" > "Portals", highlight "Portal 1 Name", press the Keyboard button on your remote, and type "GlobalStreamHub 4K".',
       },
       {
         stepNumber: 4,
-        title: 'Enter Portal 1 URL',
-        description: 'Type Portal 1 URL: http://uk-premium.streamdns.me:8080/c and click Save (or press OK on remote).',
+        title: 'Enter Portal 1 URL & Save',
+        description: 'Highlight "Portal 1 URL" and type http://uk-premium.streamdns.me:8080/c exactly (lowercase /c at the end), then press OK to save.',
         codeOrValue: 'http://uk-premium.streamdns.me:8080/c',
       },
       {
         stepNumber: 5,
-        title: 'Restart Portal',
-        description: 'Go back to System Settings and click "Restart Portal". Your MAG box will load the full TV portal automatically.',
+        title: 'Set Timezone (Europe/London) & Restart Portal',
+        description: 'Set Localization to Europe/London (or your local timezone) under Settings > Localization so EPG program times align cleanly, then click "Restart Portal" to boot straight into Live TV.',
+      },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'Video Output Mode',
+        value: '1080p-50 or 2160p-50 (MAG 424/524)',
+        explanation: 'Matches native 50fps UK & European live sports broadcasts without 60Hz pulldown stutter.',
+      },
+      {
+        setting: 'Buffer Size',
+        value: '2 Seconds (Settings > Advanced)',
+        explanation: 'Prevents packet stalls during high-bitrate evening football matches.',
+      },
+      {
+        setting: 'Portal Localization',
+        value: 'Europe/London (or Regional Zone)',
+        explanation: 'Ensures the Stalker middleware EPG clock matches real local kickoff times.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Why does my MAG box show "Your STB is blocked" or "Page loading error"?',
+        a: 'This almost always means either your 00:1A:79 MAC address has not been linked to an active subscription yet, a character in the Portal URL has a typo, or your ISP router is blocking the portal hostname—contact WhatsApp support for a direct backup portal URL.',
+      },
+      {
+        q: 'Can a MAG 524 or 424 box play 4K HDR channels?',
+        a: 'Yes! MAG 420/424 and MAG 520/524 boxes feature 4K HEVC/H.265 hardware decoding. Older MAG 254 boxes are capped at 1080p HD, so stick to Full HD 60fps feeds on MAG 254.',
+      },
+      {
+        q: 'How do I fix missing EPG times on my MAG box?',
+        a: 'Open Inner Portal > System Settings > Localization, choose your exact city/country NTP timezone, save, and restart the portal.',
       },
     ],
     pros: [
       'Classic set-top box interface with dedicated numeric channel keys',
       'Zero Android bloatware or background app interference',
+      'Direct one-button boot into TV channels for effortless family use',
     ],
   },
 
@@ -1193,7 +1422,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     rating: 4.9,
     verifiedDate: 'August 2026',
     appUrl: 'https://www.iptvsmarters.com/#downloads',
-    summary: 'Stream all live 4K sports and cinema on your Windows PC, laptop, or Apple Mac with multi-window playback, recording, and customizable screen ratios.',
+    summary: 'Stream all 18,500+ live 4K sports channels and 65,000+ VODs natively on Windows 11/10 PCs, gaming laptops, and macOS Apple Silicon/Intel Macs with multi-window viewing, keyboard channel navigation, and dual-monitor full screen.',
     targetKeywords: [
       'iptv smarters windows 11 download',
       'iptv smarters pro mac dmg setup',
@@ -1208,19 +1437,51 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Download IPTV Smarters Desktop Installer',
-        description: 'Download the official Windows (.exe) or Mac (.dmg) installer directly from the Smarters website.',
+        title: 'Download IPTV Smarters Desktop (Or Official CBR TV Desktop)',
+        description: 'Download the official Windows (.exe) or macOS (.dmg) desktop package directly from iptvsmarters.com—or grab our native CBR TV Desktop client built with zero extra setup.',
         actionUrl: 'https://www.iptvsmarters.com/#downloads',
+        tip: 'On macOS, if Gatekeeper warns about an internet download, right-click the app in Applications and select Open.'
       },
       {
         stepNumber: 2,
-        title: 'Install & Run the Program',
-        description: 'Follow on-screen installation prompts and launch IPTV Smarters on your computer.',
+        title: 'Install & Launch Desktop Player',
+        description: 'Run the Windows setup wizard (or drag Smarters into Applications on Mac) and open IPTV Smarters Pro.',
       },
       {
         stepNumber: 3,
-        title: 'Enter Xtream Codes Login',
-        description: 'Select "Login with Xtream Codes API", type your credentials, and click Add User.',
+        title: 'Enter Xtream Codes API & Enable Hardware GPU Decoding',
+        description: 'Select "Login with Xtream Codes API", paste your Server URL, Username, and Password, click Add User, and open Settings > Player to confirm Hardware GPU Acceleration is active for silky 4K 60FPS playback.',
+      },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'Hardware GPU Decoding',
+        value: 'Enabled (DXVA2 / VideoToolbox)',
+        explanation: 'Uses NVIDIA, AMD, Intel QuickSync, or Apple M-Series GPUs for silent, cool 4K 60FPS playback.',
+      },
+      {
+        setting: 'Stream Format',
+        value: 'MPEG-TS (.ts)',
+        explanation: 'Lowest delay on live Premier League, F1, and UFC broadcasts.',
+      },
+      {
+        setting: 'Display Scaling',
+        value: '16:9 Fit to Screen (Multi-Monitor Ready)',
+        explanation: 'Run Live Sports full screen on a second monitor while working normally on your primary display.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does IPTV Smarters Desktop work on Windows 11 ARM and Apple Silicon Macs (M1–M4)?',
+        a: 'Yes! Both Windows 10/11 PCs and Apple Silicon Macs run natively—or you can install our dedicated CBR TV Desktop app or stream straight from Chrome via the WebTV portal.',
+      },
+      {
+        q: 'How do I fix a black screen with audio only in IPTV Smarters on Windows?',
+        a: 'Toggle Hardware Decoding inside Smarters Player Settings, or open the channel with our dedicated CBR TV Desktop or VLC Media Player for broader HEVC/Dolby codec support.',
+      },
+      {
+        q: 'Can I watch on both my Windows PC and my living room FireStick?',
+        a: 'Yes! Your GlobalStreamHub credentials work across all devices; simply ensure active simultaneous streams stay within your plan connection limit (1 to 5 screens).',
       },
     ],
     pros: [
@@ -1316,7 +1577,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     popular: false,
     downloaderCode: '537992',
     appUrl: 'https://xciptv.com',
-    summary: 'XCIPTV features a sleek media-center style UI with built-in dual player engines (ExoPlayer and VLC Player) for maximum video codec compatibility on Fire TV devices.',
+    summary: 'XCIPTV features a sleek cable-style layout with dual built-in video engines (ExoPlayer and VLC Player), automatic EPG schedule refreshing, and customizable buffer tuning for Amazon FireStick 4K, 4K Max, and Fire TV Cube.',
     targetKeywords: [
       'xciptv firestick setup',
       'downloader code 537992 xciptv',
@@ -1332,41 +1593,66 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Open Downloader on FireStick',
-        description: 'Launch Downloader from your FireStick home screen.',
+        title: 'Enable Unknown Sources & Open Downloader on FireStick',
+        description: 'In FireStick Settings > My Fire TV > Developer Options, allow Downloader under Install Unknown Apps, then launch Downloader from your home screen.',
       },
       {
         stepNumber: 2,
         title: 'Enter XCIPTV Shortcode: 537992',
-        description: 'Type official shortcode 537992 (or mirror code 36009) into Downloader and click Go to download XCIPTV.',
+        description: 'Type official shortcode 537992 (or mirror code 36009) into Downloader and click Go to fetch the latest XCIPTV APK package.',
         codeOrValue: '537992',
       },
       {
         stepNumber: 3,
-        title: 'Install and Open XCIPTV',
-        description: 'Click Install when prompted, then click Open.',
+        title: 'Install, Clean Up APK & Open XCIPTV',
+        description: 'Click Install when prompted, then delete the temporary APK installer to preserve FireStick storage before clicking Open.',
       },
       {
         stepNumber: 4,
-        title: 'Enter Xtream Server Details',
-        description: 'Enter Server URL: http://uk-premium.streamdns.me:8080, your Username, and Password.',
+        title: 'Enter GlobalStreamHub Xtream Server Details',
+        description: 'Enter Server URL (http://uk-premium.streamdns.me:8080), your Username, and Password carefully with zero spaces.',
       },
       {
         stepNumber: 5,
-        title: 'Sign In and Enjoy 4K TV',
-        description: 'Click Sign In. The app will sync your channels and VOD library in seconds.',
+        title: 'Sign In & Select ExoPlayer for 4K Sports',
+        description: 'Click Sign In to download your 18,500+ channels and 65,000+ VODs. Open XCIPTV Settings > Player Settings and set Live TV to ExoPlayer (Hardware) for stutter-free 60FPS football.',
+      },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'Live TV Player Engine',
+        value: 'ExoPlayer (Hardware)',
+        explanation: 'Provides crisp hardware-decoded 4K 60FPS sports playback on FireStick 4K and Fire TV Cube.',
+      },
+      {
+        setting: 'VOD Movies Player Engine',
+        value: 'VLC Player Engine',
+        explanation: 'Built-in fallback engine that smoothly handles multi-track MKV audio and external subtitles.',
+      },
+      {
+        setting: 'Stream Format',
+        value: 'MPEG-TS (.ts)',
+        explanation: 'Delivers fast live channel switching and low broadcast delay.',
       },
     ],
     faqs: [
       {
         q: 'Which player engine is best in XCIPTV?',
-        a: 'ExoPlayer is recommended for live sports 60FPS streams; VLC Player is great for older foreign movie audio tracks.'
+        a: 'ExoPlayer is recommended for live sports 60FPS streams and low-latency zapping; VLC Player works best for older movies with multi-language audio tracks or ASS subtitles.'
+      },
+      {
+        q: 'Why does XCIPTV say "Login Failed" when my credentials are correct?',
+        a: 'Verify there is no trailing space after your Username/Password and confirm http:// (not https://) matches your activation sheet.'
+      },
+      {
+        q: 'Can I turn off adult channels or lock categories inside XCIPTV?',
+        a: 'Yes! Open Settings > Parental Control inside XCIPTV, create a 4-digit PIN, and hide or lock any category you prefer.'
       }
     ],
     pros: [
       'Dual video player architecture (ExoPlayer + VLC)',
-      'Built-in backup backup EPG sync options',
-      'Customizable home screen shortcuts',
+      'Built-in automatic EPG sync and manual refresh options',
+      'Customizable home screen shortcuts and catch-up support',
     ],
   },
 
@@ -1390,7 +1676,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     popular: true,
     downloaderCode: '80198',
     appUrl: 'https://www.iptvsmarters.com/smarters.apk',
-    summary: 'Install IPTV Smarters Pro on any Android TV or Google TV device (Sony, Philips, TCL, Nvidia Shield, Mecool) to stream 24,000+ live 4K channels and movies.',
+    summary: 'Install IPTV Smarters Pro on any Android TV or Google TV device (Sony Bravia, Philips, TCL, Nvidia Shield Pro, Chromecast with Google TV, Xiaomi Box) to stream 18,500+ live 4K channels and 65,000+ movies with clean remote navigation.',
     targetKeywords: [
       'iptv smarters android tv setup',
       'google tv smarters pro apk',
@@ -1406,30 +1692,56 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Download via Google Play or Downloader',
-        description: 'Search for "IPTV Smarters" in the Google Play Store on your TV, or use Downloader with shortcode 80198.',
+        title: 'Install Downloader on Android TV & Fetch Code 80198',
+        description: 'Install "Downloader by AFTVnews" from the Google Play Store on your Android TV / Google TV, enable Install Unknown Apps for Downloader in Security settings, and type shortcode 80198.',
         codeOrValue: '80198',
+        tip: 'For an official pre-configured experience with Anti-ISP routing built in, enter Downloader code 2130837 for CBR TV.'
       },
       {
         stepNumber: 2,
-        title: 'Open App & Select Xtream Codes API',
-        description: 'Choose "Login with Xtream Codes API" on the welcome screen.',
+        title: 'Launch Smarters & Select Xtream Codes API',
+        description: 'Open IPTV Smarters Pro, choose TV layout when asked for device type, accept Terms, and select "Login with Xtream Codes API".',
       },
       {
         stepNumber: 3,
-        title: 'Enter Your Credentials',
-        description: 'Name: StreamUK, Server URL: http://uk-premium.streamdns.me:8080, Username, and Password.',
+        title: 'Enter Your GlobalStreamHub Credentials',
+        description: 'Enter Playlist Name (GlobalStreamHub), Server URL (http://uk-premium.streamdns.me:8080), Username, and Password.',
       },
       {
         stepNumber: 4,
-        title: 'Add User & Start Watching',
-        description: 'Click "Add User" to download your live channel guide and 4K VOD catalog.',
+        title: 'Add User & Enable Hardware Decoder Playback',
+        description: 'Click "Add User" to download Live TV, Movies, Series, and Catch-up. Open Settings > Player Settings and pick Hardware Decoder for crisp 4K UHD on your television.',
+      },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'Player Selection',
+        value: 'Hardware Decoder (Native)',
+        explanation: 'Uses native Android TV MediaCodec hardware pipelines for smooth 50fps/60fps 4K sports.',
+      },
+      {
+        setting: 'Stream Format',
+        value: 'MPEG-TS (.ts)',
+        explanation: 'Recommended for zero-lag channel zapping and synchronized EPG feeds.',
+      },
+      {
+        setting: 'EPG Auto Update',
+        value: 'Daily / On Start',
+        explanation: 'Keeps Premier League, Champions League, and TV show listings fresh.',
       },
     ],
     faqs: [
       {
         q: 'Does Smarters Pro support parental PIN control on Android TV?',
-        a: 'Yes, you can set a custom 4-digit PIN in Settings to lock Adult or specific channel categories.'
+        a: 'Yes, you can set a custom 4-digit PIN in Settings > Parental Control to lock Adult or specific channel categories.'
+      },
+      {
+        q: 'How do I transfer my Smarters Pro login using my phone keyboard on Google TV?',
+        a: 'Install the Google TV / Google Home app on your phone, tap the Remote Keyboard button, and paste your Server URL and password directly into the TV input box.'
+      },
+      {
+        q: 'Does IPTV Smarters Pro run on Sony Bravia, TCL, and Hisense Google TVs?',
+        a: 'Yes! Any television running Android TV 8+ or Google TV supports Smarters Pro and our CBR TV app (Downloader code 2130837) without needing a separate FireStick.'
       }
     ],
     pros: [
@@ -1457,7 +1769,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     verifiedDate: 'August 2026',
     badge: 'Best Power-User Player',
     appUrl: 'https://play.google.com/store/apps/details?id=studio.scillarium.ottnavigator',
-    summary: 'OTT Navigator is the ultimate customizable IPTV player for Android TV power users. Features advanced picture-in-picture, timeline studio view, custom codec filters, and multi-provider merging.',
+    summary: 'OTT Navigator is the deepest customizable IPTV player for Android TV and Nvidia Shield TV Pro enthusiasts—featuring dynamic Studio timeline guides, multi-view PiP, MediaCodec/VLC codec selection, auto-reconnect, and multi-provider merging.',
     targetKeywords: [
       'ott navigator android tv setup',
       'ott navigator iptv google play',
@@ -1472,25 +1784,57 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Install from Google Play Store',
-        description: 'Open Google Play Store on your Android TV and install "OTT Navigator IPTV".',
+        title: 'Install OTT Navigator from Google Play Store',
+        description: 'Open Google Play Store on your Android TV, Google TV, or Nvidia Shield Pro and install "OTT Navigator IPTV".',
         actionUrl: 'https://play.google.com/store/apps/details?id=studio.scillarium.ottnavigator',
       },
       {
         stepNumber: 2,
-        title: 'Configure Provider',
-        description: 'Go to Settings > Provider > Add Provider > Select "Xtream Codes".',
+        title: 'Add Provider Using Xtream Codes',
+        description: 'Launch OTT Navigator, open Settings > Provider > Add Provider, and choose "Xtream Codes" (this loads channels, VOD, and catch-up cleanly).',
       },
       {
         stepNumber: 3,
-        title: 'Enter StreamUK Line',
-        description: 'Type Server URL, Username, and Password, then click Apply.',
+        title: 'Enter GlobalStreamHub Server URL, Username & Password',
+        description: 'Type your Server URL, Username, and Password, set Provider Name to GlobalStreamHub 4K, and press Apply to sync all 18,500+ channels.',
+        tip: 'Enable "Reload EPG on launch" in Provider properties so matchday kickoffs are always current.'
       },
       {
         stepNumber: 4,
-        title: 'Select Studio EPG View',
-        description: 'Choose your preferred UI theme (Studio layout gives a stunning modern Sky/BBC grid).',
+        title: 'Enable Studio EPG Layout & Hardware Codec',
+        description: 'Go to Settings > Visual > Interface Template to activate Studio mode, then open Settings > Player and confirm MediaCodec Hardware Acceleration and Auto Frame Rate are enabled.',
       },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'Video Codec Engine',
+        value: 'MediaCodec (Hardware)',
+        explanation: 'Unlocks zero-drop 4K HEVC/H.265 60FPS playback and Shield AI upscaling.',
+      },
+      {
+        setting: 'UI Template',
+        value: 'Studio Grid / Timeline',
+        explanation: 'Provides an interactive preview screen beside the live channel & EPG list.',
+      },
+      {
+        setting: 'Auto-Reconnect on Stall',
+        value: 'Enabled',
+        explanation: 'Automatically resumes the live stream seamlessly if your home Wi-Fi drops briefly.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Why choose OTT Navigator over TiviMate or Smarters on Shield TV?',
+        a: 'OTT Navigator offers granular codec debugging, picture-in-picture channel browsing, custom audio delay/equalizer offsets, and multi-view grids.'
+      },
+      {
+        q: 'Can OTT Navigator play 4K HDR VOD movies with external subtitles?',
+        a: 'Yes! OTT Navigator supports built-in multi-language subtitles plus OpenSubtitles/VLC track switching.'
+      },
+      {
+        q: 'Is OTT Navigator free on Android TV?',
+        a: 'Yes, the core Live TV, Xtream Codes login, and EPG guide work free on Google Play, with optional Studio/PiP upgrades inside the app.'
+      }
     ],
     pros: [
       'Deepest customization of any Android player',
@@ -1517,7 +1861,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     verifiedDate: 'August 2026',
     badge: 'Samsung & LG Certified',
     appUrl: 'https://smartone-iptv.com/plugin/smart_one/main_generate',
-    summary: 'Smart One IPTV is a top-rated dedicated application for Samsung (Tizen OS) and LG (webOS) Smart TVs with simple web portal MAC playlist generation and 4K HDR playback.',
+    summary: 'Smart One IPTV is an official Smart Hub / LG Content Store application built specifically for Samsung Tizen and LG webOS Smart TVs—supporting LG Magic Remote pointer navigation, fast MAC-key Xtream activation, and direct 4K HDR playback without extra hardware.',
     targetKeywords: [
       'smart one iptv samsung setup',
       'smart one iptv lg webos',
@@ -1535,35 +1879,61 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Install Smart One IPTV on TV',
-        description: 'Search "Smart One IPTV" in Samsung Apps or LG Content Store and install it.',
+        title: 'Install Smart One IPTV from Your TV App Store',
+        description: 'Open Samsung Apps or the LG Content Store on your Smart TV, search for "Smart One IPTV", and click Install.',
       },
       {
         stepNumber: 2,
         title: 'Note Your TV MAC Address & Key ID',
-        description: 'Open the app to find your Device MAC Address and ID displayed on screen.',
+        description: 'Launch Smart One IPTV to view your TV MAC Address and activation Key ID shown in the top panel.',
       },
       {
         stepNumber: 3,
-        title: 'Upload Playlist on Smart One Portal',
-        description: 'Visit https://smartone-iptv.com/plugin/smart_one/main_generate on phone/PC. Enter MAC address and select Xtream Codes API (or M3U).',
+        title: 'Open Smart One Web Portal on Phone or PC',
+        description: 'Visit https://smartone-iptv.com/plugin/smart_one/main_generate on your phone/PC, enter your TV MAC address, and select Xtream API Playlist.',
         actionUrl: 'https://smartone-iptv.com/plugin/smart_one/main_generate',
       },
       {
         stepNumber: 4,
-        title: 'Enter StreamUK Credentials & Click Generate',
-        description: 'Input Server URL, Username, and Password, then click "Generate Smart Key".',
+        title: 'Enter GlobalStreamHub Credentials & Generate Smart Key',
+        description: 'Input Playlist Name, Server URL, Username, and Password, then click "Add Playlist / Generate Smart Key".',
+        tip: 'Using Xtream API inside Smart One avoids parsing slow oversized M3U files on TV memory.'
       },
       {
         stepNumber: 5,
-        title: 'Reload TV App',
-        description: 'Press the Reload button on your Smart TV to access 24,000+ live 4K channels.',
+        title: 'Reload Smart One on TV & Enjoy 4K Channels',
+        description: 'Press the Reload / Green button on your TV remote (or restart the app) to load all live channels, EPG, and VOD categories.',
+      },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'Player Type',
+        value: 'Samsung / LG Native Player',
+        explanation: 'Uses hardware-accelerated Tizen/webOS video pipelines for 4K HDR10 and crisp live sports motion.',
+      },
+      {
+        setting: 'Connection Type',
+        value: 'Xtream Codes API via Portal',
+        explanation: 'Loads large 18,500+ channel lineups faster than raw M3U text files on TV RAM.',
+      },
+      {
+        setting: 'Network',
+        value: 'Ethernet or 5GHz Wi-Fi',
+        explanation: 'Ensures consistent 35+ Mbps throughput for native 4K UHD broadcasts.',
       },
     ],
     faqs: [
       {
         q: 'Does Smart One IPTV work with the LG Magic Remote cursor?',
         a: 'Yes, full pointer/air-mouse navigation and scroll-wheel channel browsing are supported on all LG webOS models.'
+      },
+      {
+        q: 'How is Smart One IPTV different from IBO Player or SET IPTV on Samsung TVs?',
+        a: 'All three run natively on Samsung Tizen & LG webOS without a FireStick; Smart One is particularly responsive with LG Magic Remote scrolling and Xtream portal switching.'
+      },
+      {
+        q: 'What should I do if Smart One stalls loading channels on an older Smart TV?',
+        a: 'Unplug the TV power cord for 30 seconds to clear cached TV memory, or message WhatsApp support so we can customize a lighter UK/US/Sports bouquet for older Smart TVs.'
       }
     ],
     pros: [
@@ -1591,7 +1961,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     verifiedDate: 'August 2026',
     badge: 'tvOS 17/18 Ready',
     appUrl: 'https://apps.apple.com/app/snapp-iptv/id1584988771',
-    summary: 'A sleek, lightweight Apple TV player with fast channel switching, full Siri Remote touch navigation, and clean EPG display for Apple ecosystems.',
+    summary: 'Snapp IPTV 4K is a clean, ultra-lightweight Apple App Store player built for tvOS, iOS, and iPadOS—offering sub-second channel zapping, Siri Remote touchpad gestures, Dolby 5.1 audio passthrough, and low-RAM startup for Apple TV 4K.',
     targetKeywords: [
       'snapp iptv apple tv',
       'apple tv 4k iptv player app store',
@@ -1606,25 +1976,52 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Open Apple TV App Store',
-        description: 'Search for "Snapp IPTV" in the App Store on your Apple TV 4K or iPhone.',
+        title: 'Open Apple TV, iPhone, or iPad App Store',
+        description: 'Open the official App Store on your Apple TV 4K, iPhone, or iPad and search for "Snapp IPTV".',
         actionUrl: 'https://apps.apple.com/app/snapp-iptv/id1584988771',
       },
       {
         stepNumber: 2,
-        title: 'Install & Launch the App',
-        description: 'Download and open Snapp IPTV.',
+        title: 'Install & Launch Snapp IPTV',
+        description: 'Click Get to install Snapp IPTV directly via your Apple ID (zero sideloading or developer profiles needed), then open the app.',
       },
       {
         stepNumber: 3,
-        title: 'Select Xtream Codes Login',
-        description: 'Enter Server URL, Username, and Password.',
+        title: 'Select Xtream Codes API & Paste Credentials',
+        description: 'Choose Xtream Codes login and paste your Server URL, Username, and Password using the iPhone Apple TV Remote keyboard.',
+        tip: 'Enable Apple TV > Settings > Video and Audio > Match Frame Rate for judder-free UK 50Hz and US 60Hz live sports.'
       },
       {
         stepNumber: 4,
-        title: 'Save & Stream',
-        description: 'Click Save to start watching 4K 60FPS sports and cinema.',
+        title: 'Save Playlist & Start Watching 4K 60FPS',
+        description: 'Click Save to load Live TV, EPG schedules, and VOD movies with instant channel zapping.',
       },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'tvOS Match Frame Rate',
+        value: 'Enabled (Apple TV Video Settings)',
+        explanation: 'Automatically aligns HDMI refresh rate with 50fps Premier League or 60fps NFL broadcasts.',
+      },
+      {
+        setting: 'Audio Output',
+        value: 'Dolby Digital 5.1 / Auto',
+        explanation: 'Passes surround sound cleanly to HomePod stereo pairs or HDMI eARC soundbars.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Does Snapp IPTV work on both Apple TV HD and Apple TV 4K?',
+        a: 'Yes! Snapp IPTV runs smoothly on Apple TV HD (1080p), all three generations of Apple TV 4K, iPhone, and iPad.'
+      },
+      {
+        q: 'Is Snapp IPTV or IPTVX better for Apple TV 4K?',
+        a: 'Snapp IPTV is ultra-fast and minimal for pure live TV zapping, whereas IPTVX and iMPlayer add Netflix-style Top Shelf VOD grids and iCloud cross-device syncing.'
+      },
+      {
+        q: 'Does Snapp IPTV require a VPN on Apple TV?',
+        a: 'No! Our Equinix CDN routing keeps UK, US, and European channels flowing cleanly over standard fibre broadband.'
+      }
     ],
     pros: [
       'Smooth tvOS gesture remote navigation',
@@ -1651,7 +2048,7 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     verifiedDate: 'August 2026',
     badge: '100% Free & Open Source',
     appUrl: 'https://www.videolan.org/vlc/',
-    summary: 'The iconic open-source media player allows direct network streaming of M3U Plus playlists on Windows, Mac, and Linux with zero proprietary software required.',
+    summary: 'The iconic free, open-source VLC Media Player streams M3U Plus IPTV playlists natively on Windows 11/10, macOS, and Linux—complete with hardware HEVC decoding, custom network caching to eliminate Wi-Fi drops, and instant Ctrl+L / Cmd+Option+P channel search.',
     targetKeywords: [
       'vlc media player iptv setup',
       'how to stream m3u in vlc',
@@ -1664,25 +2061,57 @@ export const ALL_SETUP_GUIDES: DetailedSetupGuide[] = [
     steps: [
       {
         stepNumber: 1,
-        title: 'Install VLC Media Player',
-        description: 'Download and install VLC from the official website (videolan.org).',
+        title: 'Install Official VLC Media Player',
+        description: 'Download and install VLC 64-bit directly from the official VideoLAN website (videolan.org) on Windows, macOS, or Linux.',
         actionUrl: 'https://www.videolan.org/vlc/',
       },
       {
         stepNumber: 2,
         title: 'Open Network Stream (Ctrl+N / Cmd+N)',
-        description: 'In VLC, click Media (or File on Mac) > "Open Network Stream".',
+        description: 'Launch VLC and click Media > Open Network Stream (or File > Open Network on Mac). Optionally click "Show more options" and increase Network Caching from 1000ms to 2500ms if on distant Wi-Fi.',
       },
       {
         stepNumber: 3,
-        title: 'Paste Your StreamUK M3U Plus Link',
-        description: 'Paste your personal M3U URL provided in your StreamUK activation email/WhatsApp.',
+        title: 'Paste Your GlobalStreamHub M3U Plus Link',
+        description: 'Paste the full M3U Plus URL from your activation message (ending in &type=m3u_plus&output=ts) and verify there are no extra line breaks or spaces.',
+        tip: 'Looking for full 7-day EPG TV guides and poster grids on PC/Mac instead of a plain playlist? Download our native CBR TV Desktop app on the /setup/cbr-tv-desktop/ page.'
       },
       {
         stepNumber: 4,
-        title: 'Click Play & Press Ctrl+L for Channel List',
-        description: 'Click Play. Press Ctrl+L (or Cmd+Option+P on Mac) to view the full channel playlist sidebar.',
+        title: 'Click Play & Press Ctrl+L for Searchable Channel List',
+        description: 'Click Play, then press Ctrl+L (Windows) or Cmd+Option+P (Mac) to open the searchable playlist drawer and jump straight to Sky Sports, TNT, NFL, or 4K VOD categories.',
       },
+    ],
+    recommendedSettings: [
+      {
+        setting: 'Network Caching',
+        value: '1500ms – 3000ms',
+        explanation: 'Prevents short Wi-Fi hiccups from stuttering 4K 60FPS live sports streams.',
+      },
+      {
+        setting: 'Hardware-Accelerated Decoding',
+        value: 'Automatic (DXVA2 / VideoToolbox)',
+        explanation: 'Reduces laptop CPU load and fan noise while playing 4K HEVC broadcasts.',
+      },
+      {
+        setting: 'Playlist Loop Mode',
+        value: 'Repeat Off / Manual Select',
+        explanation: 'Stops VLC from endlessly skipping through channels if you pause a live stream.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Why does VLC keep skipping to the next channel automatically?',
+        a: 'If a feed momentarily disconnects or hits your simultaneous connection limit (because another TV is already streaming on a 1-device plan), VLC jumps to the next playlist entry. Pause streams on other devices first or increase Network Caching to 2500ms.'
+      },
+      {
+        q: 'Can VLC show a 7-day EPG TV guide on Windows or Mac?',
+        a: 'VLC displays channel names and groups cleanly with Ctrl+L, but does not render an interactive EPG grid. For a full Sky-style EPG grid on Windows, macOS, or Linux, use our native CBR TV Desktop app or WebTV browser player.'
+      },
+      {
+        q: 'Does VLC work for IPTV on Linux (Ubuntu / Fedora / Steam Deck)?',
+        a: 'Yes! VLC works natively on every Linux desktop and SteamOS using the exact same M3U Plus network URL.'
+      }
     ],
     pros: [
       '100% free with zero ads or tracking',

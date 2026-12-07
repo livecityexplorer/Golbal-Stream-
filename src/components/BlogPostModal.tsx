@@ -104,7 +104,7 @@ export const BlogPostModal: React.FC<BlogPostModalProps> = ({
   const handleRelatedClick = (relatedPost: BlogPost) => {
     if (navigateTo) {
       onClose();
-      navigateTo('/blog/' + relatedPost.slug);
+      navigateTo('/blog/' + relatedPost.slug + '/');
     } else if (onOpenPost) {
       onOpenPost(relatedPost);
     }

@@ -246,8 +246,13 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
         }
 
         const currentUrl = new URL(window.location.href);
-        // Canonical tag should always point to the clean canonical path without query strings
-        canonicalEl.setAttribute('href', currentUrl.origin + currentUrl.pathname);
+        const canonicalPath = currentUrl.pathname === '/'
+          ? '/'
+          : (currentUrl.pathname.endsWith('/') ? currentUrl.pathname : `${currentUrl.pathname}/`);
+        // Only update canonical dynamically when stripping ?lang= or normalizing missing trailing slash
+        if (currentUrl.searchParams.has('lang') || !canonicalEl.getAttribute('href')) {
+          canonicalEl.setAttribute('href', 'https://globalstreamhub.net' + canonicalPath);
+        }
 
         // If a ?lang= query parameter exists in the URL, cleanly replace state in browser history
         if (currentUrl.searchParams.has('lang') && window.history && window.history.replaceState) {

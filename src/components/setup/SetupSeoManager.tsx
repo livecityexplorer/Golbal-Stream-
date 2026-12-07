@@ -62,8 +62,8 @@ export const SetupSeoManager: React.FC<SetupSeoManagerProps> = ({ guide, isHub, 
 
     if (guide && !isHub) {
       // 1. DEDICATED PLAYER & DEVICE GUIDE SEO
-      const pageTitle = `${guide.title} (2026 Tutorial) | GlobalStreamHub 4K VIP`;
-      const metaDescription = `${guide.summary} Step-by-step setup guide for ${guide.deviceCategoryLabel} using ${guide.playerName}. Verified Downloader codes, Xtream Codes API, and 4K 60FPS sports configuration.`;
+      const pageTitle = `${guide.title} (2026 Tutorial) • GlobalStreamHub`;
+      const metaDescription = `${guide.summary} Step-by-step setup guide for ${guide.deviceCategoryLabel} using ${guide.playerName}.`;
       const canonicalUrl = `${baseUrl}/setup/${guide.slug}/`;
 
       document.title = pageTitle;

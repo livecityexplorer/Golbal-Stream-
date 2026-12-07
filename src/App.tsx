@@ -360,7 +360,7 @@ export default function App() {
           themeConfig={themeConfig}
           setThemeConfig={setThemeConfig}
           onOpenSpeedTest={() => setIsSpeedTestOpen(true)}
-          onOpenDeviceGuide={() => navigateTo('/setup')}
+          onOpenDeviceGuide={() => navigateTo('/setup/')}
           onOpenCustomizer={() => setIsCustomizerOpen(true)}
           onSelectPlan={handleSelectPlan}
           navigateTo={navigateTo}
@@ -596,7 +596,7 @@ export default function App() {
         {/* Footer */}
         <Footer
           themeConfig={themeConfig}
-          onOpenDeviceGuide={() => navigateTo('/setup')}
+          onOpenDeviceGuide={() => navigateTo('/setup/')}
           onOpenSpeedTest={() => setIsSpeedTestOpen(true)}
           onOpenCookieSettings={() => setIsCookieSettingsOpen(true)}
           onOpenDomainAdvisor={() => setIsDomainAdvisorOpen(true)}

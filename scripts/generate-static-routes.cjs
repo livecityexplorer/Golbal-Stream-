@@ -134,60 +134,148 @@ const SETUP_HUB_META = {
   'firestick': {
     category: 'firestick',
     h1: 'How to Setup IPTV on Amazon FireStick & Fire TV (2026 Guide)',
-    title: 'Amazon FireStick 4K IPTV Setup: CBR TV, Downloader & TiviMate Guide • GlobalStreamHub',
-    description: 'Complete 2026 guide to setting up IPTV on Amazon FireStick 4K, 4K Max, and Fire TV Cube. Official CBR TV Downloader code 2130837, TiviMate, and anti-buffering tweaks.',
-    keywords: 'firestick iptv setup, firestick 4k max iptv, downloader code 2130837, tivimate firestick'
+    title: 'Amazon FireStick 4K IPTV Setup Guide: CBR TV (2130837) & TiviMate | GlobalStreamHub',
+    description: 'Step-by-step FireStick 4K Max, Fire TV Cube & Fire TV setup tutorials using official Downloader code 2130837 (CBR TV App), TiviMate, and IPTV Smarters Pro.',
+    keywords: 'firestick iptv setup, firestick 4k max iptv, downloader code 2130837, tivimate firestick',
+    overview: 'Amazon Fire TV devices (FireStick 4K Max Gen 2, FireStick 4K, Fire TV Cube, and Fire TV Omni) run Fire OS 6–8, giving you full hardware HEVC/H.265 4K 60FPS decoding and instant Downloader sideloading without needing a dedicated set-top box.',
+    highlights: [
+      'Official CBR TV App (Downloader Code 2130837): Pre-tuned with Anti-ISP routing so UK/US broadband throttling never interrupts Saturday 3pm football.',
+      'Developer Options on Fire OS 8: Go to Settings > My Fire TV > About, click your device name 7 times, then enable Install Unknown Apps for Downloader.',
+      'Dual-Band 5GHz & Wi-Fi 6E Support: Pair FireStick 4K Max with a 5GHz router channel (or Ugreen USB Ethernet adapter) for sub-15ms jitter on 4K HDR broadcasts.'
+    ],
+    faqs: [
+      { q: 'What is the best Downloader code for FireStick 4K in 2026?', a: 'Enter official Downloader shortcode 2130837 for our dedicated CBR TV App, 289018 / 272483 for TiviMate, or 80198 for IPTV Smarters Pro.' },
+      { q: 'Why does Developer Options not appear on my new FireStick 4K Max?', a: 'Amazon hides Developer Options by default on Fire OS 7 and 8. Open Settings > My Fire TV > About, highlight your Fire TV Stick name, and press the center Select button 7 times rapidly.' },
+      { q: 'Which FireStick hardware model handles 4K 60FPS sports best?', a: 'FireStick 4K Max (Gen 2, 16GB storage, Wi-Fi 6E) and Fire TV Cube (Gen 3, built-in Ethernet) offer the fastest channel switching and thermal headroom.' }
+    ]
   },
   'tivimate': {
     category: 'firestick',
     filterTerm: 'tivimate',
     h1: 'TiviMate IPTV Player Pro Setup Guide (Downloader Code 289018 / 272483)',
-    title: 'TiviMate IPTV Player Setup Guide: Xtream Codes & EPG Tutorial • GlobalStreamHub',
-    description: 'Step-by-step tutorial to configure TiviMate Premium IPTV Player with Xtream Codes API credentials, 7-day TV guide, and multi-screen sports view.',
-    keywords: 'tivimate setup, tivimate xtream codes, tivimate epg guide, tivimate premium buffer fix'
+    title: 'TiviMate 4K IPTV Setup Guide & Downloader Code (289018) | GlobalStreamHub',
+    description: 'Configure TiviMate IPTV Player Premium on FireStick, Android TV, and Nvidia Shield with Xtream Codes API, 7-day EPG, and multi-screen 4K sports playback.',
+    keywords: 'tivimate setup, tivimate xtream codes, tivimate epg guide, tivimate premium buffer fix',
+    overview: 'TiviMate is the premier Sky/Virgin cable-style IPTV interface for Amazon FireStick, Google TV, and Nvidia Shield TV Pro—combining sub-0.3s channel zapping, customizable 7-day EPG grids, Multi-View quad-screen sports playback, and SMB/USB DVR recording.',
+    highlights: [
+      'Xtream Codes API Login: Always connect TiviMate via Xtream Codes (Server URL + Username + Password) instead of flat M3U links so Live TV, 65,000+ VODs, and 7-day Catch-up stay properly indexed.',
+      'Auto Frame Rate (AFR) for Sports: Toggle Settings > Playback > Auto Frame Rate ON so UK 50fps Premier League feeds and US 60fps NFL games play without motion judder.',
+      'Multi-View Quad Screen: Hold OK on any live match > Multi-View > Add Screen to follow up to four simultaneous 60FPS fixtures.'
+    ],
+    faqs: [
+      { q: 'What is the official TiviMate Downloader code for FireStick?', a: 'Enter Downloader code 289018 or 272483 (mirror 278077) on FireStick, or install TiviMate straight from the Google Play Store on Nvidia Shield and Google TV.' },
+      { q: 'Does TiviMate work with GlobalStreamHub 7-day EPG and Catch-Up?', a: 'Yes! Once logged in via Xtream Codes API, TiviMate automatically downloads full 7-day UK/US/EU EPG schedules and marks Catch-Up channels with a clock icon.' },
+      { q: 'How do I unlock TiviMate Premium across multiple TVs?', a: 'Register a TiviMate account via the TiviMate Companion Android app or tivimate.com, then sign in under Settings > Unlock Premium on up to 5 Android TV / FireStick devices.' }
+    ]
   },
   'smarters': {
     category: 'firestick',
     filterTerm: 'smarters',
     h1: 'IPTV Smarters Pro & Smarters Lite Setup Guide (All Devices)',
-    title: 'IPTV Smarters Pro Setup Guide: FireStick, iOS, Android & Smart TV • GlobalStreamHub',
-    description: 'How to install and activate IPTV Smarters Pro and Smarters Player Lite. Server URL, username, password login instructions for all devices.',
-    keywords: 'iptv smarters pro login, smarters player lite setup, iptv smarters firestick code'
+    title: 'IPTV Smarters Pro Setup Guide for FireStick, Android, PC & Smart TV | GlobalStreamHub',
+    description: 'Complete installation and login instructions for IPTV Smarters Pro across Amazon Fire TV, Android TV, Windows, macOS, and iOS.',
+    keywords: 'iptv smarters pro login, smarters player lite setup, iptv smarters firestick code',
+    overview: 'IPTV Smarters Pro (and Smarters Player Lite on Apple iOS/macOS) offers a clean 4-tile home layout separating Live TV, Movies, Series, and Catch-Up—making it one of the easiest cross-platform apps for families across FireStick, Android TV, iPhone, Windows, and Mac.',
+    highlights: [
+      'Cross-Platform Consistency: Run the same intuitive layout via Downloader code 80198 on FireStick/Android TV, App Store on iPhone/iPad, or native Windows/macOS installers.',
+      'Built-In ExoPlayer & VLC Fallback: Switch seamlessly between Hardware Decoder and VLC inside Player Settings if any international channel uses uncommon audio codecs.',
+      '4-Digit Parental PIN Locks: Hide or lock specific live categories or VOD ratings inside Settings > Parental Control in seconds.'
+    ],
+    faqs: [
+      { q: 'Is IPTV Smarters Pro free to use with a GlobalStreamHub subscription?', a: 'Yes! Smarters Pro on FireStick/Android and Smarters Player Lite on iOS/iPadOS load Live TV, VOD Movies, Series, and EPG at zero extra app cost.' },
+      { q: 'What format should I choose inside Smarters Pro Settings?', a: 'Keep Stream Format on MPEG-TS (.ts) for home broadband and fibre lines; switch to HLS (.m3u8) on iPhone 5G cellular travel if connections fluctuate.' },
+      { q: 'Can I save multiple profiles inside IPTV Smarters Pro?', a: 'Yes, use the Switch User screen to keep separate logins or kid-friendly profiles on the same FireStick or tablet.' }
+    ]
   },
   'smart-tv': {
     category: 'smart-tv',
     h1: 'Smart TV IPTV Setup: Samsung Tizen & LG webOS Walkthroughs',
-    title: 'Smart TV IPTV Setup Guide: Samsung Tizen & LG webOS Tutorials • GlobalStreamHub',
-    description: 'How to install and activate IPTV on Samsung Smart TV (Tizen) and LG Smart TV (webOS) using IBO Player, Nanomid, SmartOne, and SET IPTV.',
-    keywords: 'samsung smart tv iptv, lg webos iptv app, ibo player activation, smartone iptv'
+    title: 'Samsung Tizen & LG webOS Smart TV IPTV Setup: IBO Player & SmartOne | GlobalStreamHub',
+    description: 'Direct Smart TV setup without a FireStick. Activate IBO Player Pro, SET IPTV, or Smart One IPTV on Samsung QLED and LG OLED TVs in 2 minutes.',
+    keywords: 'samsung smart tv iptv, lg webos iptv app, ibo player activation, smartone iptv',
+    overview: 'Watch 18,500+ 4K channels directly on Samsung QLED/OLED (Tizen OS) and LG OLED/NanoCell (webOS) televisions using only your TV remote—no external HDMI stick required. Activate IBO Player Pro, SET IPTV, or Smart One IPTV cleanly via web portal.',
+    highlights: [
+      'Zero Extra Cables or Boxes: Download IBO Player Pro, SET IPTV, or Smart One IPTV directly from the Samsung Smart Hub or LG Content Store.',
+      'Native Panel Optimization: Plays 4K HDR10 feeds using LG α9/α11 and Samsung Neo Quantum internal hardware video pipelines.',
+      'Memory Tip for Older TVs: If a 2017–2020 Smart TV runs low on RAM loading full global bouquets, contact WhatsApp support to trim your playlist to UK + USA + Sports.'
+    ],
+    faqs: [
+      { q: 'Do I need a FireStick if I own a modern Samsung or LG Smart TV?', a: 'No—apps like IBO Player Pro, SET IPTV, and Smart One run natively inside Tizen and webOS. However, adding a FireStick 4K Max later unlocks our CBR TV App (2130837) and TiviMate.' },
+      { q: 'Which Samsung & LG Smart TV player handles 4K HDR best?', a: 'IBO Player Pro offers the smoothest 4K HEVC engine and quickest Xtream portal loading on both LG OLED and Samsung Neo QLED TVs.' },
+      { q: 'Should I plug an Ethernet cable into my Smart TV?', a: 'Whenever possible, yes—Smart TV built-in Wi-Fi adapters are often 2.4GHz or low-throughput, whereas Ethernet delivers full bandwidth for 60FPS sports.' }
+    ]
   },
   'apple-tv': {
     category: 'apple',
     h1: 'Apple TV 4K, iPhone & iPad IPTV Setup Guide (IPTVX & iMPlayer)',
-    title: 'Apple TV 4K & iOS IPTV Setup Guide: IPTVX & iMPlayer • GlobalStreamHub',
-    description: 'Stream IPTV in fluid 4K 60FPS on Apple TV 4K, iPhone, and iPad using IPTVX, iMPlayer, and Smarters Lite with iCloud sync and Siri remote optimization.',
-    keywords: 'apple tv 4k iptv, iptvx setup, implayer apple tv, ios iptv app 4k'
+    title: 'Apple TV 4K, iPhone & iPad IPTV Setup Guide: IPTVX & iMPlayer | GlobalStreamHub',
+    description: 'Stream 4K 60FPS live sports and Dolby Vision VOD on Apple TV 4K, iPhone, and iPad using IPTVX, iMPlayer, Snapp UHD, and Smarters Lite.',
+    keywords: 'apple tv 4k iptv, iptvx setup, implayer apple tv, ios iptv app 4k',
+    overview: 'Apple TV 4K, iPhone 15/16/17 Pro, iPad Pro, and Apple Silicon Macs offer some of the cleanest hardware video decoding via Metal / AVPlayer and VideoToolbox—supporting Dolby Vision cinema, Spatial Audio, Siri Remote gestures, and seamless iCloud playlist sync.',
+    highlights: [
+      'App Store Native Apps (No Sideloading): Install IPTVX, iMPlayer tvOS/iOS, Snapp IPTV 4K, or Smarters Player Lite directly from the official Apple App Store.',
+      'iCloud Cross-Device Sync: Enter your Xtream login once on iPhone and sync favorites, continue-watching VOD progress, and custom groups automatically to Apple TV 4K.',
+      'tvOS Match Frame Rate: Turn on Settings > Video and Audio > Match Content so UK 50Hz football and US 60Hz NFL feeds play with zero micro-judder.'
+    ],
+    faqs: [
+      { q: 'Which Apple TV 4K IPTV app has the best Netflix-style interface?', a: 'IPTVX leads for Apple Top Shelf posters, Dolby Vision VOD, and iCloud sync, while iMPlayer tvOS adds 2x2 Quad Multi-Screen for watching 4 live sports channels together.' },
+      { q: 'Can I paste my Xtream URL onto Apple TV without typing with the remote?', a: 'Yes! Keep your iPhone nearby and tap the Apple TV Keyboard prompt to paste Server URL, Username, and Password straight from WhatsApp or Email.' },
+      { q: 'Does Smarters Player Lite cost anything on iPhone or iPad?', a: 'No, Smarters Player Lite is 100% free on the iOS App Store and includes Picture-in-Picture multitasking and AirPlay 2 casting.' }
+    ]
   },
   'android': {
     category: 'android-tv',
     h1: 'Android TV, Google TV & NVIDIA Shield Pro IPTV Setup Guide',
-    title: 'Android TV & Google TV IPTV Setup: NVIDIA Shield & Chromecast • GlobalStreamHub',
-    description: 'Setup tutorial for NVIDIA Shield TV Pro, Chromecast with Google TV, Xiaomi TV Box, and Sony Bravia Android TVs with hardware 4K acceleration.',
-    keywords: 'android tv iptv, nvidia shield iptv setup, chromecast google tv iptv'
+    title: 'Android TV, Google TV & Nvidia Shield IPTV Setup (CBR TV 2130837) | GlobalStreamHub',
+    description: 'Install CBR TV Official App (Downloader 2130837), TiviMate, and OTT Navigator on Nvidia Shield Pro, Chromecast with Google TV, Sony Bravia, and Xiaomi boxes.',
+    keywords: 'android tv iptv, nvidia shield iptv setup, chromecast google tv iptv',
+    overview: 'Android TV and Google TV hardware—especially Nvidia Shield TV Pro, Google TV Streamer, Chromecast 4K, Sony Bravia, TCL, and Hisense Google TVs—delivers native Google Play access to TiviMate, OTT Navigator, and our official CBR TV app (Downloader 2130837).',
+    highlights: [
+      'Nvidia Shield AI Upscaling: Pairs Hardware MediaCodec decoding inside TiviMate or CBR TV with Tegra X1+ neural sharpening on 1080p 50fps UK football broadcasts.',
+      '1-Click Play Store Apps: Install Downloader by AFTVnews, TiviMate, or OTT Navigator directly from Google Play without developer cable workarounds.',
+      'Official CBR TV App (Code 2130837): Includes custom Anti-ISP proxy routing and a pre-configured 4K sports EPG tailored for Virgin Media, BT, Sky, and North American ISPs.'
+    ],
+    faqs: [
+      { q: 'Does CBR TV (Downloader code 2130837) run on Sony Bravia and Google TV?', a: 'Yes! Install "Downloader by AFTVnews" from Google Play on your TV, allow Unknown Apps for Downloader, and enter 2130837 to install CBR TV directly.' },
+      { q: 'Which player is fastest on Nvidia Shield TV Pro?', a: 'CBR TV App (2130837) offers zero-config Anti-ISP routing, while TiviMate Pro and OTT Navigator offer the deepest EPG and multi-view customization.' },
+      { q: 'How do I fix 50Hz judder on Google TV?', a: 'Enable "Match content frame rate" inside Google TV Display & Sound settings and enable Auto Frame Rate inside TiviMate or CBR TV playback preferences.' }
+    ]
   },
   'pc-web': {
     category: 'pc-web',
     h1: 'Windows PC, Mac & Web Browser 4K IPTV Player Setup Guide',
-    title: 'PC & Web Browser 4K IPTV Player: CBR TV Desktop, Windows & Mac • GlobalStreamHub',
-    description: 'Watch 18,500+ channels on any Windows PC, macOS Apple Silicon, or Linux computer using our official CBR TV desktop client or WebTV browser player.',
-    keywords: 'webtv iptv player, cbr tv desktop, watch iptv in browser, vlc iptv playlist, pc iptv 4k'
+    title: 'PC, Mac & Web Browser 4K IPTV Setup Guide: CBR TV Desktop & VLC | GlobalStreamHub',
+    description: 'Download CBR TV Desktop for Windows, macOS, and Linux, or watch 18,500+ channels directly in Chrome, Edge, Safari, and VLC Player.',
+    keywords: 'webtv iptv player, cbr tv desktop, watch iptv in browser, vlc iptv playlist, pc iptv 4k',
+    overview: 'Stream all 18,500+ live channels and 65,000+ movies on Windows 11/10, macOS (Apple Silicon M1–M4 & Intel), Linux, and Chromebooks—either natively via our dedicated CBR TV Desktop app, inside any browser with WebTV, or via open-source VLC Media Player.',
+    highlights: [
+      'Native CBR TV Desktop App: Dedicated installers for Windows (.exe), macOS Apple Silicon/Intel (.dmg), and Linux with full 7-day EPG and hardware GPU decoding.',
+      'Zero-Install WebTV Player: Open webtv.iptvsmarters.com in Chrome, Edge, or Safari to stream immediately on locked work laptops or Chromebooks.',
+      'VLC Media Player (M3U Plus): Open Network Stream (Ctrl+N / Cmd+N) with custom caching (1500ms+) and Ctrl+L channel search.'
+    ],
+    faqs: [
+      { q: 'Which option gives the best EPG and 4K quality on Windows 11 or Mac?', a: 'Download our official CBR TV Desktop client from the /setup/cbr-tv-desktop/ page for native DXVA2/VideoToolbox GPU decoding and a full 7-day TV guide.' },
+      { q: 'Can I watch IPTV in Chrome or Safari without installing software?', a: 'Yes! Use the StreamUK WebTV browser portal—enter your Username and Password in Chrome, Edge, or Safari to stream in under 30 seconds.' },
+      { q: 'Why does my Mac or Windows laptop fan spin up on 4K streams?', a: 'Enable Hardware-Accelerated Decoding inside CBR TV Desktop, Smarters, or VLC so the GPU handles HEVC 4K decoding instead of the CPU.' }
+    ]
   },
   'formuler-mag': {
     category: 'formuler-mag',
     h1: 'Formuler (MyTVOnline 3) & MAG Box Stalker Portal Setup Guide',
-    title: 'Formuler (MOL3) & MAG Box IPTV Setup Guide: Stalker Portal • GlobalStreamHub',
-    description: 'Connect your Formuler Z11 Pro Max (MyTVOnline 3) and MAG 254/322/524 set-top boxes with MAC address registration and high-speed portal servers.',
-    keywords: 'formuler mytvonline3 setup, mag box stalker portal, formuler z11 iptv'
+    title: 'Formuler Z11 MyTVOnline 3 & MAG Box Stalker Portal IPTV Setup | GlobalStreamHub',
+    description: 'Connect Formuler Z11 Pro Max (MOL3) and MAG 524/424/322 set-top boxes with hardware Stalker Portal MAC registration and 4K catch-up.',
+    keywords: 'formuler mytvonline3 setup, mag box stalker portal, formuler z11 iptv',
+    overview: 'Dedicated Linux and hybrid IPTV receivers—led by Formuler Z11 Pro Max (MyTVOnline 3), Z10/Z Mini, and Infomir MAG 524/424/322 boxes—deliver hardware-first channel zapping, dedicated Guide/REC remote buttons, and rock-solid Ethernet reliability.',
+    highlights: [
+      'Formuler MyTVOnline 3 (MOL3): Connect via Xtream Codes API for fastest VOD search and multi-portal support, plus USB 3.0 live pause/rewind and scheduled DVR recording.',
+      'Infomir MAG Stalker Middleware: Register your 00:1A:79:... MAC address during checkout and enter Portal 1 URL (http://uk-premium.streamdns.me:8080/c) for traditional cable-box operation.',
+      'Formuler Audio Optimizer: Install the free Audio Optimizer app from Formuler Market to decode all AC3/DTS cinema tracks cleanly.'
+    ],
+    faqs: [
+      { q: 'Should Formuler Z11 users choose Xtream Codes API or Stalker MAC Portal?', a: 'Always choose Xtream Codes API inside MyTVOnline 3—it loads 18,500+ channels and 65,000+ VOD posters faster and remains portable across phones or FireSticks.' },
+      { q: 'How do I activate a MAG 254, 322, 424, or 524 box?', a: 'Send your hardware MAC address (00:1A:79:...) from the underside label via WhatsApp/checkout, enter Portal 1 URL ending in /c inside System Settings > Portals, and restart the portal.' },
+      { q: 'Can older MAG 254 boxes decode 4K HEVC streams?', a: 'Older MAG 254 units are 1080p Full HD receivers; use 1080p 60fps feeds on MAG 254 and reserve 4K UHD streams for MAG 424/524 or Formuler Z10/Z11.' }
+    ]
   }
 };
 
@@ -474,11 +562,11 @@ function renderSetupGuideSections(guide, desktopDownloads = []) {
   }
 
   if (Array.isArray(guide.steps) && guide.steps.length > 0) {
-    parts.push(`<section style="margin-bottom:1.5rem;"><h2 style="font-size:1.3rem;font-weight:700;color:#38bdf8;margin-bottom:0.75rem;">Step-by-Step Installation Instructions</h2><ol style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">${guide.steps.map(s => `<li style="margin-bottom:0.85rem;"><strong style="color:#ffffff;">${escapeHtml(s.title)}:</strong> ${escapeHtml(s.description)}${s.proTip ? ` <em>Tip: ${escapeHtml(s.proTip)}</em>` : ''}</li>`).join('')}</ol></section>`);
+    parts.push(`<section style="margin-bottom:1.5rem;"><h2 style="font-size:1.3rem;font-weight:700;color:#38bdf8;margin-bottom:0.75rem;">Step-by-Step Installation Instructions</h2><ol style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">${guide.steps.map(s => `<li style="margin-bottom:0.85rem;"><strong style="color:#ffffff;">${escapeHtml(s.title)}:</strong> ${escapeHtml(s.description)}${(s.tip || s.proTip) ? ` <em>Tip: ${escapeHtml(s.tip || s.proTip)}</em>` : ''}</li>`).join('')}</ol></section>`);
   }
 
   if (Array.isArray(guide.recommendedSettings) && guide.recommendedSettings.length > 0) {
-    parts.push(`<section style="margin-bottom:1.5rem;"><h2 style="font-size:1.25rem;font-weight:700;color:#ffffff;margin-bottom:0.5rem;">Optimal 4K Sports Playback Settings</h2><ul style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">${guide.recommendedSettings.map(rs => `<li style="margin-bottom:0.4rem;"><strong>${escapeHtml(rs.setting)}:</strong> ${escapeHtml(rs.recommendedValue)} — ${escapeHtml(rs.reason)}</li>`).join('')}</ul></section>`);
+    parts.push(`<section style="margin-bottom:1.5rem;"><h2 style="font-size:1.25rem;font-weight:700;color:#ffffff;margin-bottom:0.5rem;">Optimal 4K Sports Playback Settings</h2><ul style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">${guide.recommendedSettings.map(rs => `<li style="margin-bottom:0.4rem;"><strong>${escapeHtml(rs.setting)}:</strong> ${escapeHtml(rs.value || rs.recommendedValue || '')} — ${escapeHtml(rs.explanation || rs.reason || '')}</li>`).join('')}</ul></section>`);
   }
 
   if (Array.isArray(guide.faqs) && guide.faqs.length > 0) {
@@ -502,17 +590,25 @@ function renderSetupHubSections({ hubKey, allGuides, categories, shortcodes, isp
   const categoryMeta = hubInfo ? categories.find(c => c.id === hubInfo.category) : null;
   const parts = [];
 
+  if (hubInfo?.overview) {
+    parts.push(`<section style="margin-bottom:1.5rem;"><h2 style="font-size:1.3rem;font-weight:700;color:#38bdf8;margin-bottom:0.5rem;">Platform Architecture &amp; 4K Playback Overview</h2><p style="color:#cbd5e1;line-height:1.7;margin:0 0 0.75rem 0;">${escapeHtml(hubInfo.overview)}</p>${Array.isArray(hubInfo.highlights) ? `<ul style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">${hubInfo.highlights.map(h => `<li style="margin-bottom:0.4rem;">${escapeHtml(h)}</li>`).join('')}</ul>` : ''}</section>`);
+  }
+
   if (categoryMeta) {
     parts.push(`<section style="margin-bottom:1.5rem;"><h2 style="font-size:1.25rem;font-weight:700;color:#38bdf8;margin-bottom:0.5rem;">Supported ${escapeHtml(categoryMeta.name)} Hardware</h2><p style="color:#cbd5e1;line-height:1.65;">Compatible models: ${escapeHtml((categoryMeta.devices || []).join(', '))}. Official CBR TV App Downloader Code: <strong>2130837</strong>.</p></section>`);
   }
 
   parts.push(`<section style="margin-bottom:1.75rem;"><h2 style="font-size:1.3rem;font-weight:700;color:#ffffff;margin-bottom:0.75rem;">${hubInfo ? `Available Walkthroughs (${matchingGuides.length})` : `All Supported Device Setup Guides (${matchingGuides.length})`}</h2><div style="display:grid;gap:0.9rem;">${matchingGuides.map(g => `<article style="padding:0.9rem 1rem;border-radius:10px;background:rgba(15,23,42,0.6);border:1px solid rgba(255,255,255,0.08);"><h3 style="font-size:1.05rem;font-weight:700;margin:0 0 0.35rem 0;"><a href="/setup/${escapeHtml(g.slug)}/" style="color:#38bdf8;text-decoration:none;">${escapeHtml(g.title)}</a></h3><p style="color:#cbd5e1;font-size:14px;line-height:1.6;margin:0 0 0.35rem 0;">${escapeHtml(g.summary)}</p><p style="color:#94a3b8;font-size:12px;margin:0;">Player: ${escapeHtml(g.playerName)} • Time: ${escapeHtml(g.timeEstimate)}${g.downloaderCode ? ` • Downloader Code: ${escapeHtml(g.downloaderCode)}` : ''}</p></article>`).join('')}</div></section>`);
 
-  if (Array.isArray(shortcodes) && shortcodes.length > 0) {
-    parts.push(`<section style="margin-bottom:1.5rem;"><h2 style="font-size:1.25rem;font-weight:700;color:#38bdf8;margin-bottom:0.6rem;">Verified FireStick &amp; Android TV Downloader Shortcodes</h2><ul style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">${shortcodes.map(sc => `<li style="margin-bottom:0.35rem;"><strong>${escapeHtml(sc.name)}</strong> — Code: <strong style="color:#ffffff;">${escapeHtml(sc.code)}</strong> (${escapeHtml(sc.device)})</li>`).join('')}</ul></section>`);
+  if (Array.isArray(hubInfo?.faqs) && hubInfo.faqs.length > 0) {
+    parts.push(`<section style="margin-bottom:1.5rem;"><h2 style="font-size:1.3rem;font-weight:700;color:#38bdf8;margin-bottom:0.75rem;">Frequently Asked Questions</h2>${hubInfo.faqs.map(f => `<div style="margin-bottom:0.9rem;"><h3 style="font-size:1.05rem;font-weight:700;color:#e2e8f0;margin:0 0 0.25rem 0;">${escapeHtml(f.q)}</h3><p style="color:#cbd5e1;line-height:1.65;margin:0;">${escapeHtml(f.a)}</p></div>`).join('')}</section>`);
   }
 
-  if (Array.isArray(ispTips) && ispTips.length > 0) {
+  if (Array.isArray(shortcodes) && shortcodes.length > 0 && (!hubKey || hubKey === 'firestick' || hubKey === 'android' || hubKey === 'tivimate' || hubKey === 'smarters')) {
+    parts.push(`<section style="margin-bottom:1.5rem;"><h2 style="font-size:1.25rem;font-weight:700;color:#38bdf8;margin-bottom:0.6rem;">Verified Downloader Shortcodes</h2><ul style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">${shortcodes.map(sc => `<li style="margin-bottom:0.35rem;"><strong>${escapeHtml(sc.name)}</strong> — Code: <strong style="color:#ffffff;">${escapeHtml(sc.code)}</strong> (${escapeHtml(sc.device)})</li>`).join('')}</ul></section>`);
+  }
+
+  if (!hubKey && Array.isArray(ispTips) && ispTips.length > 0) {
     parts.push(`<section style="margin-bottom:1.5rem;"><h2 style="font-size:1.25rem;font-weight:700;color:#ffffff;margin-bottom:0.6rem;">Broadband Router Optimization &amp; Anti-Throttling Settings</h2><ul style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">${ispTips.map(isp => `<li style="margin-bottom:0.45rem;"><strong>${escapeHtml(isp.ispName)} (${escapeHtml(isp.blockingFeature)}):</strong> ${escapeHtml(isp.howToDisable)} Recommended DNS: ${escapeHtml(isp.recommendedDns)}</li>`).join('')}</ul></section>`);
   }
 
@@ -559,14 +655,16 @@ function buildAliasCanonicalHtml(targetCanonicalUrl, readableTitle) {
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content="0;url=${safeUrl}" />
     <link rel="canonical" href="${safeUrl}" />
+    <script>window.location.replace(${JSON.stringify(targetCanonicalUrl)});</script>
     <title>${safeTitle} • GlobalStreamHub 4K VIP</title>
   </head>
   <body style="background:#060814;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;padding:2rem;">
     <main style="max-width:720px;margin:0 auto;">
       <h1>${safeTitle}</h1>
-      <p>View the full updated guide at the canonical page: <a href="${safeUrl}" style="color:#38bdf8;">${safeUrl}</a>.</p>
+      <p>Redirecting to the updated guide: <a href="${safeUrl}" style="color:#38bdf8;">${safeUrl}</a>.</p>
     </main>
   </body>
 </html>
@@ -743,7 +841,19 @@ async function generateStaticRoutes() {
         shortcodes: shortcodesVault,
         ispTips: ukIspOptimizations
       });
+      if (Array.isArray(hubMeta.faqs) && hubMeta.faqs.length > 0) {
+        extraSchemaNodes.push({
+          "@type": "FAQPage",
+          "@id": `${canonicalUrl}#faq`,
+          "mainEntity": hubMeta.faqs.map(f => ({
+            "@type": "Question",
+            "name": f.q,
+            "acceptedAnswer": { "@type": "Answer", "text": f.a }
+          }))
+        });
+      }
       extraFooterLinks = [
+        { href: '/setup/cbr-tv/', label: 'CBR TV App' },
         { href: '/setup/firestick/', label: 'FireStick Hub' },
         { href: '/setup/tivimate/', label: 'TiviMate Hub' },
         { href: '/setup/smarters/', label: 'Smarters Hub' },
@@ -829,41 +939,83 @@ async function generateStaticRoutes() {
         </section>`;
     } else if (route === '/free-trial') {
       meta = explicitMeta;
+      const trialFaqs = [
+        { q: 'Do I need to enter a credit card or PayPal details for the 24-hour free trial?', a: 'No credit card, debit card, or billing mandate is ever required. Your 24-hour VIP test pass costs £0.00 ($0.00) and expires automatically with zero surprise charges.' },
+        { q: 'How quickly do my Xtream Codes, M3U URL, and CBR TV App login arrive?', a: 'Trial provisioning is fully automated and delivers working credentials directly on screen and via WhatsApp or Email in roughly 10 seconds.' },
+        { q: 'Which devices and IPTV players work during the 24-hour test?', a: 'You can test on Amazon FireStick 4K Max (Downloader code 2130837 for CBR TV or 289018 for TiviMate), Samsung & LG Smart TVs, Apple TV 4K, Nvidia Shield, iPhone/iPad, Android phones, and Windows or Mac computers.' }
+      ];
       bodyHtml = `
         <section style="margin-bottom:1.5rem;">
           <h2 style="font-size:1.3rem;font-weight:700;color:#38bdf8;margin-bottom:0.65rem;">What Is Included in Your 24-Hour Free VIP Trial (£0.00)</h2>
           <ul style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">
             <li>Unrestricted access to all 18,500+ live channels across UK, USA, Canada, Ireland, and Europe.</li>
-            <li>Every Sky Sports 4K UHD, TNT Sports Ultimate, NBC Peacock, NFL RedZone, and TSN 1-5 feed.</li>
-            <li>Over 65,000+ 4K HDR movies and complete TV boxsets with multi-language subtitles.</li>
+            <li>Every Sky Sports 4K UHD, TNT Sports Ultimate, NBC Peacock, NFL RedZone, and TSN 1-5 feed with zero 3pm blackouts.</li>
+            <li>Over 65,000+ 4K HDR movies and complete TV boxsets with multi-language subtitles and 7-day Catch-Up TV.</li>
             <li>Instant automated Xtream Codes API, M3U URL, and official CBR TV app login (Downloader code: 2130837).</li>
-            <li>Zero credit card required, zero auto-billing, and full Anti-Freeze v9.8 routing without a VPN.</li>
+            <li>Zero credit card required, zero auto-billing, and full Anti-Freeze v9.8 Equinix routing without needing an external VPN.</li>
           </ul>
         </section>
         <section style="margin-bottom:1.5rem;">
           <h2 style="font-size:1.25rem;font-weight:700;color:#ffffff;margin-bottom:0.6rem;">How to Start Your Free Trial in 3 Steps</h2>
           <ol style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">
-            <li>Select your streaming device (Amazon FireStick 4K, Smart TV, Apple TV, Android TV, or PC/Mac).</li>
-            <li>Install the official CBR TV App (Downloader code 2130837) or TiviMate Pro (Downloader code 289018).</li>
-            <li>Receive instant automated credentials on-screen and activate 24 hours of uncompressed 4K 60FPS streaming.</li>
+            <li>Select your streaming device (<a href="/setup/firestick/" style="color:#38bdf8;">Amazon FireStick 4K</a>, <a href="/setup/smart-tv/" style="color:#38bdf8;">Samsung / LG Smart TV</a>, <a href="/setup/apple-tv/" style="color:#38bdf8;">Apple TV 4K</a>, <a href="/setup/android/" style="color:#38bdf8;">Android TV</a>, or <a href="/setup/pc-web/" style="color:#38bdf8;">Windows/Mac</a>).</li>
+            <li>Install the official <a href="/setup/cbr-tv/" style="color:#38bdf8;">CBR TV App (Downloader code 2130837)</a> or <a href="/setup/tivimate/" style="color:#38bdf8;">TiviMate Pro (Downloader code 289018)</a>.</li>
+            <li>Receive instant automated credentials on-screen and activate 24 hours of uncompressed 4K 60FPS streaming, plus verify your broadband via our <a href="/speed-test/" style="color:#38bdf8;">Equinix CDN Speed Test</a>.</li>
           </ol>
+        </section>
+        <section style="margin-bottom:1.5rem;">
+          <h2 style="font-size:1.3rem;font-weight:700;color:#38bdf8;margin-bottom:0.75rem;">Free Trial Frequently Asked Questions</h2>
+          ${trialFaqs.map(f => `<div style="margin-bottom:0.85rem;"><h3 style="font-size:1.05rem;font-weight:700;color:#e2e8f0;margin:0 0 0.25rem 0;">${escapeHtml(f.q)}</h3><p style="color:#cbd5e1;line-height:1.65;margin:0;">${escapeHtml(f.a)}</p></div>`).join('')}
         </section>`;
+      extraSchemaNodes.push({
+        "@type": "FAQPage",
+        "@id": `${canonicalUrl}#faq`,
+        "mainEntity": trialFaqs.map(f => ({
+          "@type": "Question",
+          "name": f.q,
+          "acceptedAnswer": { "@type": "Answer", "text": f.a }
+        }))
+      });
     } else if (route === '/speed-test') {
       meta = explicitMeta;
+      const speedFaqs = [
+        { q: 'Why does Netflix work fine while live 4K sports IPTV buffers at 8pm?', a: 'VoD services like Netflix buffer up to 60 seconds ahead and are rarely throttled by UK/US ISPs, whereas live 60FPS football matches require steady real-time throughput with low jitter. Disabling ISP Web Safe / Shield filters and connecting on 5GHz Wi-Fi or Ethernet fixes 95% of evening buffering.' },
+        { q: 'What broadband speed and ping do I need for 4K 60FPS UHD channels?', a: 'A reliable 35 Mbps download speed with under 35ms ping and under 2ms packet jitter is ideal for native 4K HEVC 60FPS sports, while 20 Mbps handles all 1080p 60fps feeds smoothly.' },
+        { q: 'How do Virgin Media, BT, and Sky customers stop weekend matchday throttling?', a: 'Log into your ISP portal and disable Web Safe (Virgin Media), Smart Setup & Web Protect (BT), or Broadband Shield (Sky), then use our official CBR TV App (Downloader code 2130837) which includes built-in Anti-ISP routing.' }
+      ];
       bodyHtml = `
         <section style="margin-bottom:1.5rem;">
           <h2 style="font-size:1.3rem;font-weight:700;color:#38bdf8;margin-bottom:0.6rem;">Global 10Gbps Equinix CDN Streaming Clusters</h2>
           <ul style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">
-            <li><strong>London Docklands (Equinix LD4 &amp; LD8):</strong> Direct UK LINX peering (<5ms ping for BT, Virgin Media, Sky, Hyperoptic).</li>
-            <li><strong>Frankfurt (DE-CIX Edge):</strong> Central European fiber hub (<8ms latency across Germany, France, Switzerland, Austria).</li>
-            <li><strong>Amsterdam (AMS-IX Cluster):</strong> Benelux &amp; Nordic 4K relay (<7ms latency).</li>
+            <li><strong>London Docklands (Equinix LD4 &amp; LD8):</strong> Direct UK LINX peering (&lt;5ms ping for BT, Virgin Media, Sky, Hyperoptic).</li>
+            <li><strong>Frankfurt (DE-CIX Edge):</strong> Central European fiber hub (&lt;8ms latency across Germany, France, Switzerland, Austria).</li>
+            <li><strong>Amsterdam (AMS-IX Cluster):</strong> Benelux &amp; Nordic 4K relay (&lt;7ms latency).</li>
             <li><strong>New York / Secaucus (Equinix NY4) &amp; Toronto:</strong> Transatlantic North American 100Gbps uplinks for NFL, NBA, NHL, and MLS.</li>
           </ul>
         </section>
         <section style="margin-bottom:1.5rem;">
-          <h2 style="font-size:1.25rem;font-weight:700;color:#ffffff;margin-bottom:0.6rem;">Minimum Broadband Speeds for Smooth 4K 60FPS</h2>
-          <p style="color:#cbd5e1;line-height:1.65;">720p HD: 10 Mbps • 1080p Full HD 60FPS: 20 Mbps • Native 4K UHD HDR10: 35+ Mbps with under 35ms latency and &lt; 2ms jitter. If you experience peak-hour buffering on Virgin Media, BT, or Sky, review our <a href="/setup/firestick/" style="color:#38bdf8;">ISP Anti-Block settings</a>.</p>
+          <h2 style="font-size:1.25rem;font-weight:700;color:#ffffff;margin-bottom:0.6rem;">Minimum Broadband Speeds &amp; Jitter Benchmarks for 4K 60FPS</h2>
+          <p style="color:#cbd5e1;line-height:1.65;">720p HD: 10 Mbps • 1080p Full HD 60FPS: 20 Mbps • Native 4K UHD HDR10: 35+ Mbps with under 35ms latency and &lt; 2ms jitter. Always test directly from the streaming room or via Ethernet/5GHz Wi-Fi rather than a congested 2.4GHz band.</p>
+        </section>
+        <section style="margin-bottom:1.5rem;">
+          <h2 style="font-size:1.25rem;font-weight:700;color:#38bdf8;margin-bottom:0.6rem;">Broadband Router Optimization &amp; Anti-Throttling Settings</h2>
+          <ul style="padding-left:1.35rem;color:#cbd5e1;line-height:1.65;">
+            ${ukIspOptimizations.map(isp => `<li style="margin-bottom:0.45rem;"><strong>${escapeHtml(isp.ispName)} (${escapeHtml(isp.blockingFeature)}):</strong> ${escapeHtml(isp.howToDisable)} Recommended DNS: ${escapeHtml(isp.recommendedDns)}</li>`).join('')}
+          </ul>
+        </section>
+        <section style="margin-bottom:1.5rem;">
+          <h2 style="font-size:1.3rem;font-weight:700;color:#ffffff;margin-bottom:0.75rem;">Speed &amp; Buffering Troubleshooting FAQs</h2>
+          ${speedFaqs.map(f => `<div style="margin-bottom:0.85rem;"><h3 style="font-size:1.05rem;font-weight:700;color:#e2e8f0;margin:0 0 0.25rem 0;">${escapeHtml(f.q)}</h3><p style="color:#cbd5e1;line-height:1.65;margin:0;">${escapeHtml(f.a)}</p></div>`).join('')}
         </section>`;
+      extraSchemaNodes.push({
+        "@type": "FAQPage",
+        "@id": `${canonicalUrl}#faq`,
+        "mainEntity": speedFaqs.map(f => ({
+          "@type": "Question",
+          "name": f.q,
+          "acceptedAnswer": { "@type": "Answer", "text": f.a }
+        }))
+      });
     } else if (route === '/faq') {
       meta = explicitMeta;
       bodyHtml = `
@@ -1012,11 +1164,6 @@ async function generateStaticRoutes() {
     );
 
     fs.writeFileSync(targetFile, customHtml, 'utf-8');
-
-    const cleanFile = path.join(distDir, `${cleanRoute}.html`);
-    fs.mkdirSync(path.dirname(cleanFile), { recursive: true });
-    fs.writeFileSync(cleanFile, customHtml, 'utf-8');
-
     generatedCount++;
   }
 
@@ -1030,15 +1177,11 @@ async function generateStaticRoutes() {
     fs.mkdirSync(aliasDir, { recursive: true });
     fs.writeFileSync(path.join(aliasDir, 'index.html'), aliasHtml, 'utf-8');
 
-    const aliasHtmlFile = path.join(distDir, `${cleanAlias}.html`);
-    fs.mkdirSync(path.dirname(aliasHtmlFile), { recursive: true });
-    fs.writeFileSync(aliasHtmlFile, aliasHtml, 'utf-8');
-
     redirectCount++;
   }
 
   console.log(`✅ Generated ${generatedCount} rich canonical static HTML pages (matching sitemap.xml 1:1)!`);
-  console.log(`🔗 Generated ${redirectCount} canonical-consolidated HTML pages for legacy aliases!`);
+  console.log(`🔗 Generated ${redirectCount} clean redirect HTML pages for legacy aliases (no duplicate .html files)!`);
 }
 
 generateStaticRoutes().catch((err) => {
