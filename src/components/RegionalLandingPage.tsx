@@ -252,16 +252,16 @@ export const RegionalLandingPage: React.FC<RegionalLandingPageProps> = ({
   };
 
   const allMarkets: { key: RegionalMarket; label: string; flag: string; path: string }[] = [
-    { key: 'uk', label: 'UK', flag: '🇬🇧', path: '/uk-iptv' },
-    { key: 'usa', label: 'USA', flag: '🇺🇸', path: '/usa-iptv' },
-    { key: 'canada', label: 'Canada', flag: '🇨🇦', path: '/canada-iptv' },
-    { key: 'ireland', label: 'Ireland', flag: '🇮🇪', path: '/ireland-iptv' },
-    { key: 'germany', label: 'Germany', flag: '🇩🇪', path: '/germany-iptv' },
-    { key: 'france', label: 'France', flag: '🇫🇷', path: '/france-iptv' },
-    { key: 'spain', label: 'Spain', flag: '🇪🇸', path: '/spain-iptv' },
-    { key: 'italy', label: 'Italy', flag: '🇮🇹', path: '/italy-iptv' },
-    { key: 'netherlands', label: 'Netherlands', flag: '🇳🇱', path: '/netherlands-iptv' },
-    { key: 'europe', label: 'All Europe', flag: '🇪🇺', path: '/europe-iptv' },
+    { key: 'uk', label: 'UK', flag: '🇬🇧', path: '/uk-iptv/' },
+    { key: 'usa', label: 'USA', flag: '🇺🇸', path: '/usa-iptv/' },
+    { key: 'canada', label: 'Canada', flag: '🇨🇦', path: '/canada-iptv/' },
+    { key: 'ireland', label: 'Ireland', flag: '🇮🇪', path: '/ireland-iptv/' },
+    { key: 'germany', label: 'Germany', flag: '🇩🇪', path: '/germany-iptv/' },
+    { key: 'france', label: 'France', flag: '🇫🇷', path: '/france-iptv/' },
+    { key: 'spain', label: 'Spain', flag: '🇪🇸', path: '/spain-iptv/' },
+    { key: 'italy', label: 'Italy', flag: '🇮🇹', path: '/italy-iptv/' },
+    { key: 'netherlands', label: 'Netherlands', flag: '🇳🇱', path: '/netherlands-iptv/' },
+    { key: 'europe', label: 'All Europe', flag: '🇪🇺', path: '/europe-iptv/' },
   ];
 
   return (
@@ -389,9 +389,9 @@ export const RegionalLandingPage: React.FC<RegionalLandingPageProps> = ({
             <div className="pt-2">
               <button
                 onClick={() => {
-                  if (market === 'usa') navigateTo('/usabestiptv');
-                  else if (market === 'uk') navigateTo('/ukbestiptv');
-                  else navigateTo('/europemoststableiptv');
+                  if (market === 'usa') navigateTo('/usabestiptv/');
+                  else if (market === 'uk') navigateTo('/ukbestiptv/');
+                  else navigateTo('/europemoststableiptv/');
                 }}
                 className="w-full max-w-3xl mx-auto p-4 rounded-2xl bg-gradient-to-r from-indigo-950/80 via-slate-900/90 to-cyan-950/80 border border-cyan-500/30 hover:border-cyan-400 transition-all text-left flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-xl group cursor-pointer"
               >

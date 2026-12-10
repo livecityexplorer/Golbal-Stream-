@@ -12,16 +12,16 @@ export interface CountryOption {
 }
 
 export const COUNTRIES: CountryOption[] = [
-  { code: 'UK', name: 'United Kingdom', flag: '🇬🇧', currency: 'GBP', currencySymbol: '£', path: '/uk-iptv' },
-  { code: 'US', name: 'United States', flag: '🇺🇸', currency: 'USD', currencySymbol: '$', path: '/usa-iptv' },
-  { code: 'CA', name: 'Canada', flag: '🇨🇦', currency: 'CAD', currencySymbol: 'CA$', path: '/canada-iptv' },
-  { code: 'IE', name: 'Ireland', flag: '🇮🇪', currency: 'EUR', currencySymbol: '€', path: '/ireland-iptv' },
-  { code: 'DE', name: 'Germany', flag: '🇩🇪', currency: 'EUR', currencySymbol: '€', path: '/germany-iptv' },
-  { code: 'FR', name: 'France', flag: '🇫🇷', currency: 'EUR', currencySymbol: '€', path: '/france-iptv' },
-  { code: 'ES', name: 'Spain', flag: '🇪🇸', currency: 'EUR', currencySymbol: '€', path: '/spain-iptv' },
-  { code: 'IT', name: 'Italy', flag: '🇮🇹', currency: 'EUR', currencySymbol: '€', path: '/italy-iptv' },
-  { code: 'NL', name: 'Netherlands', flag: '🇳🇱', currency: 'EUR', currencySymbol: '€', path: '/netherlands-iptv' },
-  { code: 'EU', name: 'All Europe', flag: '🇪🇺', currency: 'EUR', currencySymbol: '€', path: '/europe-iptv' },
+  { code: 'UK', name: 'United Kingdom', flag: '🇬🇧', currency: 'GBP', currencySymbol: '£', path: '/uk-iptv/' },
+  { code: 'US', name: 'United States', flag: '🇺🇸', currency: 'USD', currencySymbol: '$', path: '/usa-iptv/' },
+  { code: 'CA', name: 'Canada', flag: '🇨🇦', currency: 'CAD', currencySymbol: 'CA$', path: '/canada-iptv/' },
+  { code: 'IE', name: 'Ireland', flag: '🇮🇪', currency: 'EUR', currencySymbol: '€', path: '/ireland-iptv/' },
+  { code: 'DE', name: 'Germany', flag: '🇩🇪', currency: 'EUR', currencySymbol: '€', path: '/germany-iptv/' },
+  { code: 'FR', name: 'France', flag: '🇫🇷', currency: 'EUR', currencySymbol: '€', path: '/france-iptv/' },
+  { code: 'ES', name: 'Spain', flag: '🇪🇸', currency: 'EUR', currencySymbol: '€', path: '/spain-iptv/' },
+  { code: 'IT', name: 'Italy', flag: '🇮🇹', currency: 'EUR', currencySymbol: '€', path: '/italy-iptv/' },
+  { code: 'NL', name: 'Netherlands', flag: '🇳🇱', currency: 'EUR', currencySymbol: '€', path: '/netherlands-iptv/' },
+  { code: 'EU', name: 'All Europe', flag: '🇪🇺', currency: 'EUR', currencySymbol: '€', path: '/europe-iptv/' },
 ];
 
 interface CountrySelectorProps {
@@ -53,7 +53,8 @@ export const CountrySelector: React.FC<CountrySelectorProps> = ({
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  const activeCountry = COUNTRIES.find(c => c.path === currentPath) || 
+  const normalizedCurrent = currentPath === '/' ? '/' : `${currentPath.replace(/\/+$/, '')}/`;
+  const activeCountry = COUNTRIES.find(c => c.path === normalizedCurrent) || 
     (currency === 'GBP' ? COUNTRIES[0] : currency === 'CAD' ? COUNTRIES[2] : COUNTRIES[1]);
 
   const handleSelect = (country: CountryOption) => {

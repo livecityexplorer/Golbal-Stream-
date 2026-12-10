@@ -211,7 +211,7 @@ export const DeviceSetupModal: React.FC<DeviceSetupModalProps> = ({ isOpen, onCl
                 <button
                   onClick={() => {
                     onClose();
-                    navigateTo('/setup/cbr-tv');
+                    navigateTo('/setup/cbr-tv/');
                   }}
                   className="px-3.5 py-2 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 font-black text-xs transition-all cursor-pointer flex items-center gap-1.5 shadow-md shadow-amber-500/20"
                 >
@@ -221,7 +221,7 @@ export const DeviceSetupModal: React.FC<DeviceSetupModalProps> = ({ isOpen, onCl
                 <button
                   onClick={() => {
                     onClose();
-                    navigateTo('/setup');
+                    navigateTo('/setup/');
                   }}
                   className="px-3.5 py-2 rounded-xl bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5"
                 >

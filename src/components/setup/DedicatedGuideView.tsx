@@ -149,7 +149,7 @@ export const DedicatedGuideView: React.FC<DedicatedGuideViewProps> = ({
         </button>
         <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
         <button
-          onClick={() => navigateTo('/setup')}
+          onClick={() => navigateTo('/setup/')}
           className="hover:text-indigo-300 transition-colors font-medium cursor-pointer"
         >
           Setup Guides Hub
@@ -157,7 +157,7 @@ export const DedicatedGuideView: React.FC<DedicatedGuideViewProps> = ({
         <ChevronRight className="w-3.5 h-3.5 text-slate-600" />
         <button
           onClick={() => {
-            navigateTo('/setup');
+            navigateTo('/setup/');
           }}
           className="hover:text-indigo-300 transition-colors text-slate-300 font-medium cursor-pointer"
         >
@@ -172,7 +172,7 @@ export const DedicatedGuideView: React.FC<DedicatedGuideViewProps> = ({
       {/* Back to Hub Floating Header Pill */}
       <div className="flex items-center justify-between gap-4">
         <button
-          onClick={() => navigateTo('/setup')}
+          onClick={() => navigateTo('/setup/')}
           className="inline-flex items-center gap-2 text-xs font-semibold text-slate-200 hover:text-white bg-[#131622] hover:bg-[#181d2e] px-3.5 py-2 rounded-xl border border-white/[0.08] transition-all cursor-pointer group min-h-[38px]"
         >
           <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1 text-indigo-400 group-hover:text-white" />
